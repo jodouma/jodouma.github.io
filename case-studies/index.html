@@ -1,5 +1,7 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><meta name="description" content="Fifteen production, cloud and teaching case studies organized around platform ownership, reliability, security, edge controls, data, real-time systems and technical transfer."><meta name="theme-color" content="#faf9f6"><meta name="robots" content="index,follow"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="canonical" href="https://jodouma.github.io/case-studies/"><link rel="alternate" hreflang="en" href="https://jodouma.github.io/case-studies/"><link rel="alternate" hreflang="fr" href="https://jodouma.github.io/fr/case-studies/"><link rel="alternate" hreflang="x-default" href="https://jodouma.github.io/case-studies/"><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="Production Infrastructure Case Studies — Youssef Douma"><meta property="og:description" content="Fifteen production, cloud and teaching case studies organized around platform ownership, reliability, security, edge controls, data, real-time systems and technical transfer."><meta property="og:image" content="https://jodouma.github.io/visual/social-card-v3.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="Youssef Douma, Sr. Site Reliability Engineer, Founder of Solen Digital"><meta property="og:url" content="https://jodouma.github.io/case-studies/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Production Infrastructure Case Studies — Youssef Douma"><meta name="twitter:description" content="Fifteen production, cloud and teaching case studies organized around platform ownership, reliability, security, edge controls, data, real-time systems and technical transfer."><meta name="twitter:image" content="https://jodouma.github.io/visual/social-card-v3.png"><meta name="twitter:image:alt" content="Youssef Douma, Sr. Site Reliability Engineer, Founder of Solen Digital"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Production Infrastructure Case Studies — Youssef Douma","description":"Fifteen production, cloud and teaching case studies organized around platform ownership, reliability, security, edge controls, data, real-time systems and technical transfer.","inLanguage":"en","mainEntity":{"@type":"Person","name":"Youssef Douma","jobTitle":"Site Reliability Engineer","email":"mailto:YoussefDouma@hotmail.com","address":{"@type":"PostalAddress","addressCountry":"Tunisia"},"sameAs":["https://www.linkedin.com/in/doumayoussef","https://github.com/jodouma"],"knowsAbout":["AI Systems Engineering","Multi-agent workflows","Platform Engineering","Cloud Infrastructure","Site Reliability Engineering","Security Engineering","DevOps","Incident Response","High-Traffic Production Platforms","PostgreSQL","Jitsi/Jibri","Cybersecurity Education","Technical Mentoring"]}}</script><title>Production Infrastructure Case Studies — Youssef Douma</title><link rel="stylesheet" href="/assets/index.CQQRER2j.css"><style>.page-hero.astro-75ysl5lo{gap:var(--space-12);padding-block:clamp(var(--space-12), 9vw, 7.5rem);grid-template-columns:minmax(0,1fr) minmax(12rem,.35fr);align-items:center;display:grid}.page-hero__copy.astro-75ysl5lo{gap:var(--space-5);display:grid}h1.astro-75ysl5lo{max-width:18ch}.page-hero__accent.astro-75ysl5lo{aspect-ratio:1;border:1px solid color-mix(in srgb, var(--accent) 24%, var(--border));background:linear-gradient(145deg, transparent 48%, color-mix(in srgb, var(--accent) 8%, transparent) 48% 52%, transparent 52%), radial-gradient(circle, var(--accent-soft) 0 18%, transparent 18% 38%, color-mix(in srgb, var(--accent) 9%, transparent) 38% 39%, transparent 39%);border-radius:50%;justify-self:end;width:min(18rem,100%);position:relative}.page-hero__accent.astro-75ysl5lo span.astro-75ysl5lo{aspect-ratio:1;background:var(--accent);border-radius:50%;width:.65rem;position:absolute}.page-hero__accent.astro-75ysl5lo span.astro-75ysl5lo:first-child{top:15%;left:42%}.page-hero__accent.astro-75ysl5lo span.astro-75ysl5lo:nth-child(2){background:var(--copper);bottom:28%;right:15%}.page-hero__accent.astro-75ysl5lo span.astro-75ysl5lo:nth-child(3){background:var(--teal);bottom:13%;left:25%}@media (width<=54rem){.page-hero.astro-75ysl5lo{grid-template-columns:1fr}.page-hero__accent.astro-75ysl5lo{display:none}}
-</style><link rel="stylesheet" href="/assets/BaseLayout.DumIOrVe.css"></head><body><a class="skip-link" href="#main-content">Skip to main content</a><header class="site-header astro-nen7h5rs"><div class="shell header-inner astro-nen7h5rs"><a class="wordmark astro-nen7h5rs" href="/" aria-label="Youssef Douma, home"><picture class="wordmark-mark astro-nen7h5rs"><source type="image/avif" srcset="/visual/youssef-douma-avatar-96.avif 1x, /visual/youssef-douma-avatar-192.avif 2x" class="astro-nen7h5rs"><source type="image/webp" srcset="/visual/youssef-douma-avatar-96.webp 1x, /visual/youssef-douma-avatar-192.webp 2x" class="astro-nen7h5rs"><img src="/visual/youssef-douma-avatar-96.jpg" srcset="/visual/youssef-douma-avatar-192.jpg 2x" alt="" width="40" height="40" decoding="async" class="astro-nen7h5rs"></picture><span class="astro-nen7h5rs">Youssef Douma</span></a><nav class="desktop-nav astro-nen7h5rs" aria-label="Primary navigation"><a href="/" class="astro-nen7h5rs">Home</a><a href="/parcours/" class="astro-nen7h5rs">Parcours</a><a href="/case-studies/" aria-current="page" class="astro-nen7h5rs">Case Studies</a><a href="/capabilities/" class="astro-nen7h5rs">Capabilities</a><a href="/projects/" class="astro-nen7h5rs">Projects</a></nav><div class="header-actions astro-nen7h5rs"><nav class="locale-switcher astro-f246tfyc" aria-label="Language selector"><a href="/case-studies/" data-locale="en" lang="en" hreflang="en" aria-label="View this page in English" aria-current="page" class="astro-f246tfyc"><svg class="locale-flag astro-f246tfyc" viewBox="0 0 24 16" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice"><rect width="24" height="16" fill="#012169" class="astro-f246tfyc"></rect><path d="M0 0 24 16M24 0 0 16" stroke="#fff" stroke-width="4" class="astro-f246tfyc"></path><path d="M0 0 24 16M24 0 0 16" stroke="#C8102E" stroke-width="1.75" class="astro-f246tfyc"></path><path d="M12 0v16M0 8h24" stroke="#fff" stroke-width="6" class="astro-f246tfyc"></path><path d="M12 0v16M0 8h24" stroke="#C8102E" stroke-width="3" class="astro-f246tfyc"></path></svg><span class="locale-code astro-f246tfyc">EN</span></a><a href="/fr/case-studies/" data-locale="fr" lang="fr" hreflang="fr" aria-label="View this page in French" class="astro-f246tfyc"><svg class="locale-flag astro-f246tfyc" viewBox="0 0 24 16" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice"><rect width="8" height="16" fill="#0055A4" class="astro-f246tfyc"></rect><rect x="8" width="8" height="16" fill="#fff" class="astro-f246tfyc"></rect><rect x="16" width="8" height="16" fill="#EF4135" class="astro-f246tfyc"></rect></svg><span class="locale-code astro-f246tfyc">FR</span></a></nav><script>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><meta name="description" content="Fifteen production, cloud and teaching case studies organized around platform ownership, reliability, security, edge controls, data, real-time systems and technical transfer."><meta name="theme-color" content="#faf9f6"><meta name="robots" content="index,follow"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="canonical" href="https://jodouma.github.io/case-studies/"><link rel="alternate" hreflang="en" href="https://jodouma.github.io/case-studies/"><link rel="alternate" hreflang="fr" href="https://jodouma.github.io/fr/case-studies/"><link rel="alternate" hreflang="x-default" href="https://jodouma.github.io/case-studies/"><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:title" content="Production Infrastructure Case Studies — Youssef Douma"><meta property="og:description" content="Fifteen production, cloud and teaching case studies organized around platform ownership, reliability, security, edge controls, data, real-time systems and technical transfer."><meta property="og:image" content="https://jodouma.github.io/visual/social-card-v3.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="Youssef Douma, Sr. Site Reliability Engineer, Founder of Solen Digital"><meta property="og:url" content="https://jodouma.github.io/case-studies/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Production Infrastructure Case Studies — Youssef Douma"><meta name="twitter:description" content="Fifteen production, cloud and teaching case studies organized around platform ownership, reliability, security, edge controls, data, real-time systems and technical transfer."><meta name="twitter:image" content="https://jodouma.github.io/visual/social-card-v3.png"><meta name="twitter:image:alt" content="Youssef Douma, Sr. Site Reliability Engineer, Founder of Solen Digital"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Production Infrastructure Case Studies — Youssef Douma","description":"Fifteen production, cloud and teaching case studies organized around platform ownership, reliability, security, edge controls, data, real-time systems and technical transfer.","inLanguage":"en","mainEntity":{"@type":"Person","name":"Youssef Douma","jobTitle":"Site Reliability Engineer","email":"mailto:YoussefDouma@hotmail.com","address":{"@type":"PostalAddress","addressCountry":"Tunisia"},"sameAs":["https://www.linkedin.com/in/doumayoussef","https://github.com/jodouma"],"knowsAbout":["AI Systems Engineering","Multi-agent workflows","Platform Engineering","Cloud Infrastructure","Site Reliability Engineering","Security Engineering","DevOps","Incident Response","High-Traffic Production Platforms","PostgreSQL","Jitsi/Jibri","Cybersecurity Education","Technical Mentoring"]}}</script><title>Production Infrastructure Case Studies — Youssef Douma</title><style>.case-card.astro-4dw4sxam{gap:var(--space-4);grid-column:span 6;align-content:start;display:grid;position:relative;overflow:hidden}.case-card.astro-4dw4sxam:before{background:linear-gradient(90deg, var(--yd-brand), var(--yd-mark), var(--yd-warm));content:"";opacity:.82;height:.22rem;position:absolute;inset:0 0 auto}.case-card.astro-4dw4sxam header.astro-4dw4sxam{justify-content:space-between;align-items:center;gap:var(--space-4);display:flex}.case-card.astro-4dw4sxam header.astro-4dw4sxam span.astro-4dw4sxam{background:linear-gradient(90deg, var(--border-strong), transparent);width:4.5rem;height:1px}.case-card--signature.astro-4dw4sxam{background:radial-gradient(circle at 100% 0, color-mix(in srgb, var(--accent) 10%, transparent), transparent 14rem), var(--surface-strong)}.result.astro-4dw4sxam{color:var(--accent-strong);font-weight:750}.case-card.astro-4dw4sxam>p.astro-4dw4sxam:not(.meta,.result){color:var(--ink-soft)}.case-card.astro-4dw4sxam a.astro-4dw4sxam{margin-top:var(--space-3);font-weight:750}@media (width<=48rem){.case-card.astro-4dw4sxam{grid-column:1/-1}}.section--tight.astro-q7obu3qe{padding-block:var(--space-8)}.library-map.astro-q7obu3qe{gap:var(--space-3);grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));margin:0;padding:0;list-style:none;display:grid}.library-map.astro-q7obu3qe a.astro-q7obu3qe{height:100%;padding:var(--space-4) var(--space-5);border:1px solid var(--yd-line);border-radius:var(--radius-md);background:var(--yd-card);color:var(--yd-ink);grid-template-columns:auto minmax(0,1fr);align-items:center;gap:4px 14px;text-decoration:none;display:grid}.library-map.astro-q7obu3qe a.astro-q7obu3qe:hover{border-color:var(--yd-mark)}.library-map__count.astro-q7obu3qe{color:var(--yd-green);grid-row:span 2;font-size:2.4rem;font-weight:800;line-height:1}.library-map__name.astro-q7obu3qe{font-weight:700;line-height:1.25}.library-map__marks.astro-q7obu3qe{gap:4px;display:flex}.library-map__marks.astro-q7obu3qe span.astro-q7obu3qe{background:var(--yd-mark);border-radius:4px;width:14px;height:14px}.study-grid.astro-q7obu3qe{gap:var(--space-5);grid-template-columns:repeat(12,minmax(0,1fr));display:grid}.study-grid.astro-q7obu3qe .case-card{grid-column:span 4}.group-heading.astro-q7obu3qe{gap:var(--space-5);grid-template-columns:auto minmax(0,1fr);align-items:start;display:grid}.group-heading.astro-q7obu3qe>span.astro-q7obu3qe{aspect-ratio:1;border:1px solid var(--accent);width:3rem;color:var(--accent-strong);font-family:var(--font-mono);font-size:var(--text-xs);border-radius:50%;place-items:center;font-weight:800;display:grid}.group-heading.astro-q7obu3qe p.astro-q7obu3qe:last-child{color:var(--ink-soft)}.boundary-grid.astro-q7obu3qe{gap:var(--space-12);grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);display:grid}.boundary-grid.astro-q7obu3qe a.astro-q7obu3qe{color:var(--accent-strong);font-weight:750}@media (width<=62rem){.study-grid.astro-q7obu3qe .case-card{grid-column:span 6}.boundary-grid.astro-q7obu3qe{grid-template-columns:1fr}}@media (width<=44rem){.study-grid.astro-q7obu3qe .case-card{grid-column:1/-1}}
+.story-art{--ink:#152f32;--muted:#506b6a;--paper:#fff;--line:#b9d0cf;--blue:#345dd7;--teal:#00745d;--amber:#b84b2d;--soft:#e5f1ed;background:radial-gradient(#76a49933 .8px,#0000 .9px) 50%/15px 15px,#f6faf8;border:1px solid #ceded8;border-radius:1.25rem;align-self:center;width:100%;min-width:0;& svg{width:100%;max-width:38rem;margin:auto;display:block}& text{fill:var(--ink);stroke:none;font:600 18px var(--font-sans);text-anchor:middle;letter-spacing:-.03em}& [data-only]:not([data-only="0"]){display:none}}.case-card .story-art svg{max-height:14rem;transition:transform .3s}.case-card:is(:hover,:focus-within) .story-art svg{transform:translateY(-.2rem)}
+.page-hero.astro-75ysl5lo{gap:var(--space-12);padding-block:clamp(var(--space-12), 9vw, 7.5rem);grid-template-columns:minmax(0,1fr) minmax(12rem,.35fr);align-items:center;display:grid}.page-hero__copy.astro-75ysl5lo{gap:var(--space-5);display:grid}h1.astro-75ysl5lo{max-width:18ch}.page-hero__accent.astro-75ysl5lo{aspect-ratio:1;border:1px solid color-mix(in srgb, var(--accent) 24%, var(--border));background:linear-gradient(145deg, transparent 48%, color-mix(in srgb, var(--accent) 8%, transparent) 48% 52%, transparent 52%), radial-gradient(circle, var(--accent-soft) 0 18%, transparent 18% 38%, color-mix(in srgb, var(--accent) 9%, transparent) 38% 39%, transparent 39%);border-radius:50%;justify-self:end;width:min(18rem,100%);position:relative}.page-hero__accent.astro-75ysl5lo span.astro-75ysl5lo{aspect-ratio:1;background:var(--accent);border-radius:50%;width:.65rem;position:absolute}.page-hero__accent.astro-75ysl5lo span.astro-75ysl5lo:first-child{top:15%;left:42%}.page-hero__accent.astro-75ysl5lo span.astro-75ysl5lo:nth-child(2){background:var(--copper);bottom:28%;right:15%}.page-hero__accent.astro-75ysl5lo span.astro-75ysl5lo:nth-child(3){background:var(--teal);bottom:13%;left:25%}@media (width<=54rem){.page-hero.astro-75ysl5lo{grid-template-columns:1fr}.page-hero__accent.astro-75ysl5lo{display:none}}
+</style><link rel="stylesheet" href="/assets/BaseLayout.DOKR9usU.css"></head><body><a class="skip-link" href="#main-content">Skip to main content</a><header class="site-header astro-nen7h5rs"><div class="shell header-inner astro-nen7h5rs"><a class="wordmark astro-nen7h5rs" href="/" aria-label="Youssef Douma, home"><picture class="wordmark-mark astro-nen7h5rs"><source type="image/avif" srcset="/visual/youssef-douma-avatar-96.avif 1x, /visual/youssef-douma-avatar-192.avif 2x" class="astro-nen7h5rs"><source type="image/webp" srcset="/visual/youssef-douma-avatar-96.webp 1x, /visual/youssef-douma-avatar-192.webp 2x" class="astro-nen7h5rs"><img src="/visual/youssef-douma-avatar-96.jpg" srcset="/visual/youssef-douma-avatar-192.jpg 2x" alt="" width="40" height="40" decoding="async" class="astro-nen7h5rs"></picture><span class="astro-nen7h5rs">Youssef Douma</span></a><nav class="desktop-nav astro-nen7h5rs" aria-label="Primary navigation"><a href="/" class="astro-nen7h5rs">Home</a><a href="/parcours/" class="astro-nen7h5rs">Parcours</a><a href="/case-studies/" aria-current="page" class="astro-nen7h5rs">Case Studies</a><a href="/capabilities/" class="astro-nen7h5rs">Capabilities</a><a href="/projects/" class="astro-nen7h5rs">Projects</a></nav><div class="header-actions astro-nen7h5rs"><nav class="locale-switcher astro-f246tfyc" aria-label="Language selector"><a href="/case-studies/" data-locale="en" lang="en" hreflang="en" aria-label="View this page in English" aria-current="page" class="astro-f246tfyc"><svg class="locale-flag astro-f246tfyc" viewBox="0 0 24 16" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice"><rect width="24" height="16" fill="#012169" class="astro-f246tfyc"></rect><path d="M0 0 24 16M24 0 0 16" stroke="#fff" stroke-width="4" class="astro-f246tfyc"></path><path d="M0 0 24 16M24 0 0 16" stroke="#C8102E" stroke-width="1.75" class="astro-f246tfyc"></path><path d="M12 0v16M0 8h24" stroke="#fff" stroke-width="6" class="astro-f246tfyc"></path><path d="M12 0v16M0 8h24" stroke="#C8102E" stroke-width="3" class="astro-f246tfyc"></path></svg><span class="locale-code astro-f246tfyc">EN</span></a><a href="/fr/case-studies/" data-locale="fr" lang="fr" hreflang="fr" aria-label="View this page in French" class="astro-f246tfyc"><svg class="locale-flag astro-f246tfyc" viewBox="0 0 24 16" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice"><rect width="8" height="16" fill="#0055A4" class="astro-f246tfyc"></rect><rect x="8" width="8" height="16" fill="#fff" class="astro-f246tfyc"></rect><rect x="16" width="8" height="16" fill="#EF4135" class="astro-f246tfyc"></rect></svg><span class="locale-code astro-f246tfyc">FR</span></a></nav><script>
   (() => {
     const links = document.querySelectorAll(".locale-switcher a[data-locale]");
     for (const link of links) {
@@ -33,4 +35,613 @@
       if (e.relatedTarget && !menu.contains(e.relatedTarget)) menu.open = false;
     });
   })();
-</script><main id="main-content"><header class="page-hero shell astro-75ysl5lo"><div class="page-hero__copy astro-75ysl5lo"><p class="eyebrow astro-75ysl5lo">Case studies</p><h1 class="astro-75ysl5lo">Production engineering at international scale</h1><p class="lede measure astro-75ysl5lo">Use this library to move from broad production ownership into the specific decisions behind reliability, security, data, edge, real-time systems, cloud foundations and teaching.</p></div><div class="page-hero__accent astro-75ysl5lo" aria-hidden="true"><span class="astro-75ysl5lo"></span><span class="astro-75ysl5lo"></span><span class="astro-75ysl5lo"></span></div></header><section class="section section--tight astro-q7obu3qe" aria-labelledby="map-title"><div class="shell astro-q7obu3qe"><h2 id="map-title" class="visually-hidden astro-q7obu3qe">The library at a glance</h2><ol class="library-map astro-q7obu3qe"><li class="astro-q7obu3qe"><a href="#collection-1" class="astro-q7obu3qe"><span class="library-map__count astro-q7obu3qe">6</span><span class="library-map__name astro-q7obu3qe">Platform Ownership and Reliability</span><span class="library-map__marks astro-q7obu3qe" aria-hidden="true"><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span></span></a></li><li class="astro-q7obu3qe"><a href="#collection-2" class="astro-q7obu3qe"><span class="library-map__count astro-q7obu3qe">5</span><span class="library-map__name astro-q7obu3qe">Security and Edge</span><span class="library-map__marks astro-q7obu3qe" aria-hidden="true"><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span></span></a></li><li class="astro-q7obu3qe"><a href="#collection-3" class="astro-q7obu3qe"><span class="library-map__count astro-q7obu3qe">2</span><span class="library-map__name astro-q7obu3qe">Data and Real-Time Systems</span><span class="library-map__marks astro-q7obu3qe" aria-hidden="true"><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span></span></a></li><li class="astro-q7obu3qe"><a href="#collection-4" class="astro-q7obu3qe"><span class="library-map__count astro-q7obu3qe">2</span><span class="library-map__name astro-q7obu3qe">Cloud Foundations and Teaching</span><span class="library-map__marks astro-q7obu3qe" aria-hidden="true"><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span></span></a></li></ol></div></section><section id="collection-1" class="section section--quiet astro-q7obu3qe"><div class="shell stack--large astro-q7obu3qe"><div class="group-heading astro-q7obu3qe"><span class="astro-q7obu3qe">01</span><div class="measure stack astro-q7obu3qe"><p class="eyebrow astro-q7obu3qe">Story collection</p><h2 class="astro-q7obu3qe">Platform Ownership and Reliability</h2><p class="astro-q7obu3qe">How unclear infrastructure became observable, recoverable and safe to operate through disciplined discovery, incident ownership and full-path engineering.</p></div></div><div class="study-grid astro-q7obu3qe"><article class="case-card card case-card--signature astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 01.1</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Operating an 80M+ Monthly-Request Platform Across 12 Domains</h3><div class="cv cv-domains astro-oyx2c5qp" aria-hidden="true"><span class="cv-domains__grid astro-oyx2c5qp"><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span></span><span class="cv-domains__edge astro-oyx2c5qp">80M+ / month</span></div><p class="result astro-4dw4sxam">80M+ monthly requests · complete production path</p><p class="astro-4dw4sxam">I operated and evolved the shared production system behind more than 80 million monthly HTTP requests across 12 domains, connecting edge, application delivery, data, security, observability, communications, recovery and business decisions.</p><a href="/case-studies/production-platform-ownership/" aria-label="Read case study: Operating an 80M+ Monthly-Request Platform Across 12 Domains" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--signature astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 01.2</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Inheriting and Mapping an Undocumented Production Estate</h3><ol class="cv cv-flow astro-oyx2c5qp" aria-hidden="true"><li class="astro-oyx2c5qp">Live discovery</li><li class="astro-oyx2c5qp">Documentation</li><li class="astro-oyx2c5qp">Operating control</li></ol><p class="result astro-4dw4sxam">Live discovery · documentation · operating control</p><p class="astro-4dw4sxam">I operated and evolved the infrastructure behind a 12-domain international marketplace processing more than 80 million monthly requests, turning an undocumented estate into a coordinated platform for delivery, data, security, observability, recovery and communications.</p><a href="/case-studies/undocumented-production-estate/" aria-label="Read case study: Inheriting and Mapping an Undocumented Production Estate" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 01.3</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Building Observable, Self-Healing Production</h3><ol class="cv cv-flow astro-oyx2c5qp" aria-hidden="true"><li class="astro-oyx2c5qp">Observability</li><li class="astro-oyx2c5qp">Recovery</li><li class="astro-oyx2c5qp">Incident response</li></ol><p class="result astro-4dw4sxam">Observability, recovery and incident response</p><p class="astro-4dw4sxam">I connected application, host, database, security, domain, crawler and recording signals to bounded recovery—and traced a recurring Passenger failure beyond its runtime symptom to certificate renewal.</p><a href="/case-studies/observable-self-healing-production/" aria-label="Read case study: Building Observable, Self-Healing Production" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 01.4</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Multi-Layer Rails, Passenger, Nginx, Redis and PostgreSQL Performance</h3><ol class="cv cv-layers astro-oyx2c5qp" aria-hidden="true"><li class="astro-oyx2c5qp">Cloudflare</li><li class="astro-oyx2c5qp">Nginx</li><li class="astro-oyx2c5qp">Passenger</li><li class="astro-oyx2c5qp">Rails</li><li class="astro-oyx2c5qp">Redis</li><li class="astro-oyx2c5qp">PostgreSQL</li></ol><p class="result astro-4dw4sxam">Cross-layer capacity and performance</p><p class="astro-4dw4sxam">I operated and evolved the shared production path behind more than 80 million monthly HTTP requests across 12 domains, connecting Cloudflare, Nginx, Passenger, Rails, PostgreSQL, Redis, observability, security controls and recovery operations.</p><a href="/case-studies/production-performance-engineering/" aria-label="Read case study: Multi-Layer Rails, Passenger, Nginx, Redis and PostgreSQL Performance" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 01.5</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Read-Only Infrastructure Audit Pipeline</h3><p class="result astro-4dw4sxam">Read-only operational governance</p><p class="astro-4dw4sxam">I built a read-only audit workflow that separated sensitive collection records from sanitized reports, documented every remote command and surfaced uncertainty rather than filling gaps with guesses.</p><a href="/case-studies/infrastructure-audit-pipeline/" aria-label="Read case study: Read-Only Infrastructure Audit Pipeline" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 01.6</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Creating a DevOps Onboarding System Where No Handover Existed</h3><p class="result astro-4dw4sxam">Mentoring, vendors and safe change</p><p class="astro-4dw4sxam">I turned infrastructure knowledge that had arrived without a handover into progressive onboarding, runbooks, reviewed changes and recovery practice—while owning provider decisions and cross-team production risk.</p><a href="/case-studies/platform-leadership-enablement/" aria-label="Read case study: Creating a DevOps Onboarding System Where No Handover Existed" class="astro-4dw4sxam">Read the engineering story →</a></article></div></div></section><section id="collection-2" class="section astro-q7obu3qe"><div class="shell stack--large astro-q7obu3qe"><div class="group-heading astro-q7obu3qe"><span class="astro-q7obu3qe">02</span><div class="measure stack astro-q7obu3qe"><p class="eyebrow astro-q7obu3qe">Story collection</p><h2 class="astro-q7obu3qe">Security and Edge</h2><p class="astro-q7obu3qe">How access, hostile traffic, DNS, TLS and crawler identity became permanent, reviewable production controls.</p></div></div><div class="study-grid astro-q7obu3qe"><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 02.1</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Establishing the Security Baseline for an Exposed Production Estate</h3><ol class="cv cv-flow astro-oyx2c5qp" aria-hidden="true"><li class="astro-oyx2c5qp">Required paths</li><li class="astro-oyx2c5qp">Controlled exposure</li><li class="astro-oyx2c5qp">Access visibility</li></ol><p class="result astro-4dw4sxam">Required paths · controlled exposure · access visibility</p><p class="astro-4dw4sxam">I transformed inconsistent exposure and access practices into a coherent production security baseline that separated public services from private dependencies and made continuous hostile activity observable and manageable.</p><a href="/case-studies/security-baseline-hardening/" aria-label="Read case study: Establishing the Security Baseline for an Exposed Production Estate" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 02.2</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Containing a CI-to-Production Intrusion at 02:00</h3><ol class="cv cv-flow astro-oyx2c5qp" aria-hidden="true"><li class="astro-oyx2c5qp">Detection</li><li class="astro-oyx2c5qp">Containment</li><li class="astro-oyx2c5qp">Recovery</li><li class="astro-oyx2c5qp">Hardening</li></ol><p class="result astro-4dw4sxam">Detection → containment → recovery → hardening</p><p class="astro-4dw4sxam">At approximately 02:00 on a Saturday, I used an access control I had built to detect an anomalous production session, trace it to a compromised Jenkins/CI pivot, contain and eradicate the intrusion, recover service and harden both environments.</p><a href="/case-studies/ci-production-intrusion/" aria-label="Read case study: Containing a CI-to-Production Intrusion at 02:00" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 02.3</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Automated Threat-Reputation and Enforcement System</h3><p class="result astro-4dw4sxam">Continuous, reversible threat enforcement</p><p class="astro-4dw4sxam">I designed and operated a threat-reputation control loop that turned suspicious production activity into reviewable edge or host action while protecting legitimate users, operators and crawlers from false positives.</p><a href="/case-studies/security-automation-abuseipdb/" aria-label="Read case study: Automated Threat-Reputation and Enforcement System" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 02.4</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Migrating 12 Production Domains Behind Cloudflare</h3><div class="cv cv-domains astro-oyx2c5qp" aria-hidden="true"><span class="cv-domains__grid astro-oyx2c5qp"><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span><span class="astro-oyx2c5qp"></span></span><span class="cv-domains__edge astro-oyx2c5qp">1 edge</span></div><p class="result astro-4dw4sxam">12-domain edge, DNS and TLS control</p><p class="astro-4dw4sxam">I migrated and integrated Cloudflare across 12 production domains, centralizing DNS, edge security, TLS/DNS-01 lifecycle, crawler access and domain monitoring through staged validation and rollback.</p><a href="/case-studies/cloudflare-edge-integration/" aria-label="Read case study: Migrating 12 Production Domains Behind Cloudflare" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 02.5</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Crawler Trust and SEO Visibility Control Plane</h3><p class="result astro-4dw4sxam">Crawler trust and search visibility</p><p class="astro-4dw4sxam">I built and operated a crawler trust and visibility control plane across 12 production domains, protecting Google, Bing, OpenAI, Anthropic and other legitimate agents while controlling impersonation, abuse and infrastructure cost.</p><a href="/case-studies/seo-control-plane/" aria-label="Read case study: Crawler Trust and SEO Visibility Control Plane" class="astro-4dw4sxam">Read the engineering story →</a></article></div></div></section><section id="collection-3" class="section section--quiet astro-q7obu3qe"><div class="shell stack--large astro-q7obu3qe"><div class="group-heading astro-q7obu3qe"><span class="astro-q7obu3qe">03</span><div class="measure stack astro-q7obu3qe"><p class="eyebrow astro-q7obu3qe">Story collection</p><h2 class="astro-q7obu3qe">Data and Real-Time Systems</h2><p class="astro-q7obu3qe">Measured data operations and secure recording infrastructure, each validated as part of the wider application path.</p></div></div><div class="study-grid astro-q7obu3qe"><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 03.1</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Reclaiming 66 GiB from a Production PostgreSQL Database</h3><div class="cv cv-bars astro-oyx2c5qp" aria-hidden="true"><span style="--w:100%" class="astro-oyx2c5qp">199 GiB</span><span style="--w:66.8%" class="astro-oyx2c5qp">133 GiB</span></div><p class="result astro-4dw4sxam">199 → 133 GiB · 66 GiB reclaimed</p><p class="astro-4dw4sxam">I reduced a production PostgreSQL database from approximately 199 GiB to 133 GiB, reclaiming 66 GiB—about 33%—through targeted maintenance, controlled access and recovery-aware validation.</p><a href="/case-studies/postgresql-storage-optimization/" aria-label="Read case study: Reclaiming 66 GiB from a Production PostgreSQL Database" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 03.2</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Secure Multidomain Recording Platform — 100 Parallel Workers Validated</h3><div class="cv cv-bars cv-bars--scale astro-oyx2c5qp" aria-hidden="true"><span style="--w:1.67%" class="astro-oyx2c5qp">5</span><span style="--w:33.3%" class="astro-oyx2c5qp">100</span><span class="is-target astro-oyx2c5qp" style="--w:100%">300 target</span></div><p class="result astro-4dw4sxam">5 baseline → 100 validated · up to 300 target</p><p class="astro-4dw4sxam">I progressed a JWT-secured Jitsi/Jibri recording platform from an initial five-worker baseline to 100 successfully validated parallel workers, with an architecture designed toward a future target of up to 300.</p><a href="/case-studies/secure-video-platform-modernization/" aria-label="Read case study: Secure Multidomain Recording Platform — 100 Parallel Workers Validated" class="astro-4dw4sxam">Read the engineering story →</a></article></div></div></section><section id="collection-4" class="section astro-q7obu3qe"><div class="shell stack--large astro-q7obu3qe"><div class="group-heading astro-q7obu3qe"><span class="astro-q7obu3qe">04</span><div class="measure stack astro-q7obu3qe"><p class="eyebrow astro-q7obu3qe">Story collection</p><h2 class="astro-q7obu3qe">Cloud Foundations and Teaching</h2><p class="astro-q7obu3qe">Earlier cloud-delivery foundations and applied security education that made repeatability and technical transfer part of the operating method.</p></div></div><div class="study-grid astro-q7obu3qe"><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 04.1</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">AWS EKS Delivery, Observability and Anomaly Detection</h3><p class="result astro-4dw4sxam">AWS EKS and observability</p><p class="astro-4dw4sxam">I designed and implemented an AWS EKS delivery and observability environment, then used Metricbeat and Kibana anomaly detection to observe behavior during a controlled DDoS-style load test.</p><a href="/case-studies/aws-eks-observability/" aria-label="Read case study: AWS EKS Delivery, Observability and Anomaly Detection" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 04.2</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Applied Cybersecurity and CTF Laboratories</h3><p class="result astro-4dw4sxam">Applied security education</p><p class="astro-4dw4sxam">I designed and delivered two isolated laboratories that connected offensive investigation with defensive architecture, repeatable setup, validation, teardown and explicit authorized-use boundaries.</p><a href="/case-studies/applied-cybersecurity-labs/" aria-label="Read case study: Applied Cybersecurity and CTF Laboratories" class="astro-4dw4sxam">Read the engineering story →</a></article></div></div></section><section class="section boundary-section astro-q7obu3qe"><div class="shell boundary-grid astro-q7obu3qe"><div class="stack astro-q7obu3qe"><p class="eyebrow astro-q7obu3qe">Public engineering detail</p><h2 class="astro-q7obu3qe">Useful architecture, disciplined boundaries</h2></div><div class="stack astro-q7obu3qe"><p class="lede astro-q7obu3qe">The case studies publish operating scale, architecture, decisions, validation and approved results. Domains, addresses, credentials, source code, customer data, exact defensive thresholds and current production configuration remain private.</p><a href="/parcours/#apprentus" class="astro-q7obu3qe">Connect the cases to the Apprentus chapter →</a></div></div></section></main><footer class="site-footer astro-jo6i4kqk"><div class="shell footer-grid astro-jo6i4kqk"><div class="stack astro-jo6i4kqk"><strong class="astro-jo6i4kqk">Youssef Douma</strong><p class="astro-jo6i4kqk">Sr. Site Reliability Engineer</p><p class="astro-jo6i4kqk">Founder, Solen Digital</p><p class="quality astro-jo6i4kqk">Engineering reliable systems and clear technical decisions.</p></div><nav class="footer-nav astro-jo6i4kqk" aria-label="Footer navigation"><span class="meta astro-jo6i4kqk">Explore</span><a href="/case-studies/" class="astro-jo6i4kqk">Case Studies</a><a href="/parcours/" class="astro-jo6i4kqk">Parcours</a><a href="/capabilities/" class="astro-jo6i4kqk">Capabilities</a><a href="/projects/" class="astro-jo6i4kqk">Projects</a></nav><div class="footer-links astro-jo6i4kqk"><span class="meta astro-jo6i4kqk">Connect</span><a href="mailto:YoussefDouma@hotmail.com" class="astro-jo6i4kqk">Email</a><a class="external astro-jo6i4kqk" href="https://www.linkedin.com/in/doumayoussef" target="_blank" rel="noreferrer">LinkedIn</a><a class="external astro-jo6i4kqk" href="https://github.com/jodouma" target="_blank" rel="noreferrer">GitHub</a><a href="/contact/" class="astro-jo6i4kqk">Contact page</a></div><p class="meta astro-jo6i4kqk">Based in Tunisia · Open to relevant international opportunities</p></div></footer></body></html>
+</script><main id="main-content"><header class="page-hero shell astro-75ysl5lo"><div class="page-hero__copy astro-75ysl5lo"><p class="eyebrow astro-75ysl5lo">Case studies</p><h1 class="astro-75ysl5lo">Production engineering at international scale</h1><p class="lede measure astro-75ysl5lo">Use this library to move from broad production ownership into the specific decisions behind reliability, security, data, edge, real-time systems, cloud foundations and teaching.</p></div><div class="page-hero__accent astro-75ysl5lo" aria-hidden="true"><span class="astro-75ysl5lo"></span><span class="astro-75ysl5lo"></span><span class="astro-75ysl5lo"></span></div></header><section class="section section--tight astro-q7obu3qe" aria-labelledby="map-title"><div class="shell astro-q7obu3qe"><h2 id="map-title" class="visually-hidden astro-q7obu3qe">The library at a glance</h2><ol class="library-map astro-q7obu3qe"><li class="astro-q7obu3qe"><a href="#collection-1" class="astro-q7obu3qe"><span class="library-map__count astro-q7obu3qe">6</span><span class="library-map__name astro-q7obu3qe">Platform Ownership and Reliability</span><span class="library-map__marks astro-q7obu3qe" aria-hidden="true"><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span></span></a></li><li class="astro-q7obu3qe"><a href="#collection-2" class="astro-q7obu3qe"><span class="library-map__count astro-q7obu3qe">5</span><span class="library-map__name astro-q7obu3qe">Security and Edge</span><span class="library-map__marks astro-q7obu3qe" aria-hidden="true"><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span></span></a></li><li class="astro-q7obu3qe"><a href="#collection-3" class="astro-q7obu3qe"><span class="library-map__count astro-q7obu3qe">2</span><span class="library-map__name astro-q7obu3qe">Data and Real-Time Systems</span><span class="library-map__marks astro-q7obu3qe" aria-hidden="true"><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span></span></a></li><li class="astro-q7obu3qe"><a href="#collection-4" class="astro-q7obu3qe"><span class="library-map__count astro-q7obu3qe">2</span><span class="library-map__name astro-q7obu3qe">Cloud Foundations and Teaching</span><span class="library-map__marks astro-q7obu3qe" aria-hidden="true"><span class="astro-q7obu3qe"></span><span class="astro-q7obu3qe"></span></span></a></li></ol></div></section><section id="collection-1" class="section section--quiet astro-q7obu3qe"><div class="shell stack--large astro-q7obu3qe"><div class="group-heading astro-q7obu3qe"><span class="astro-q7obu3qe">01</span><div class="measure stack astro-q7obu3qe"><p class="eyebrow astro-q7obu3qe">Story collection</p><h2 class="astro-q7obu3qe">Platform Ownership and Reliability</h2><p class="astro-q7obu3qe">How unclear infrastructure became observable, recoverable and safe to operate through disciplined discovery, incident ownership and full-path engineering.</p></div></div><div class="study-grid astro-q7obu3qe"><article class="case-card card case-card--signature astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 01.1</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Operating an 80M+ Monthly-Request Platform Across 12 Domains</h3><div class="story-art" aria-hidden="true"><svg viewBox="0 0 480 300" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g data-step="0" stroke="var(--blue)">
+      <g transform="translate(34 90)">
+    <circle r="13" fill="var(--paper)"/><ellipse rx="5.5" ry="13"/><path d="M-13 0H13"/>
+  </g><g transform="translate(69 90)">
+    <circle r="13" fill="var(--paper)"/><ellipse rx="5.5" ry="13"/><path d="M-13 0H13"/>
+  </g><g transform="translate(104 90)">
+    <circle r="13" fill="var(--paper)"/><ellipse rx="5.5" ry="13"/><path d="M-13 0H13"/>
+  </g><g transform="translate(34 129)">
+    <circle r="13" fill="var(--paper)"/><ellipse rx="5.5" ry="13"/><path d="M-13 0H13"/>
+  </g><g transform="translate(69 129)">
+    <circle r="13" fill="var(--paper)"/><ellipse rx="5.5" ry="13"/><path d="M-13 0H13"/>
+  </g><g transform="translate(104 129)">
+    <circle r="13" fill="var(--paper)"/><ellipse rx="5.5" ry="13"/><path d="M-13 0H13"/>
+  </g><g transform="translate(34 168)">
+    <circle r="13" fill="var(--paper)"/><ellipse rx="5.5" ry="13"/><path d="M-13 0H13"/>
+  </g><g transform="translate(69 168)">
+    <circle r="13" fill="var(--paper)"/><ellipse rx="5.5" ry="13"/><path d="M-13 0H13"/>
+  </g><g transform="translate(104 168)">
+    <circle r="13" fill="var(--paper)"/><ellipse rx="5.5" ry="13"/><path d="M-13 0H13"/>
+  </g><g transform="translate(34 207)">
+    <circle r="13" fill="var(--paper)"/><ellipse rx="5.5" ry="13"/><path d="M-13 0H13"/>
+  </g><g transform="translate(69 207)">
+    <circle r="13" fill="var(--paper)"/><ellipse rx="5.5" ry="13"/><path d="M-13 0H13"/>
+  </g><g transform="translate(104 207)">
+    <circle r="13" fill="var(--paper)"/><ellipse rx="5.5" ry="13"/><path d="M-13 0H13"/>
+  </g>
+      <path d="M125 90H136V207H125M125 129H136M125 168H136"/>
+      <path class="signal" d="M136 148H170" stroke-width="4"/><path d="m160 141 10 7-10 7"/>
+    </g>
+    <g transform="translate(226 176)">
+    <path d="M-53 0 0-22 53 0V22L0 44-53 22Z" fill="var(--paper)"/>
+    <path d="M0 22 53 0V22L0 44Z" fill="var(--soft)"/>
+    <path d="M-53 0 0 22V44M11 29l26-11M11 35l26-11"/>
+    <circle cx="-41" cy="16" r="3" fill="var(--teal)" stroke="none" class="pulse"/>
+    <path d="M-29 21l16 7"/>
+  </g>
+  <g transform="translate(226 148)">
+    <path d="M-53 0 0-22 53 0V22L0 44-53 22Z" fill="var(--paper)"/>
+    <path d="M0 22 53 0V22L0 44Z" fill="var(--soft)"/>
+    <path d="M-53 0 0 22V44M11 29l26-11M11 35l26-11"/>
+    <circle cx="-41" cy="16" r="3" fill="var(--teal)" stroke="none" class="pulse"/>
+    <path d="M-29 21l16 7"/>
+  </g>
+  <g transform="translate(226 120)">
+    <path d="M-53 0 0-22 53 0V22L0 44-53 22Z" fill="var(--paper)"/>
+    <path d="M0 22 53 0V22L0 44Z" fill="var(--soft)"/>
+    <path d="M-53 0 0 22V44M11 29l26-11M11 35l26-11"/>
+    <circle cx="-41" cy="16" r="3" fill="var(--teal)" stroke="none" class="pulse"/>
+    <path d="M-29 21l16 7"/>
+  </g>
+    <g transform="translate(412 160)"><path d="M-42-32V32a42 14 0 0 0 84 0V-32" fill="var(--soft)"/>
+  <ellipse cy="-32" rx="42" ry="14" fill="var(--paper)"/>
+  <path d="M-42-11a42 14 0 0 0 84 0M-42 10a42 14 0 0 0 84 0"/>
+  <path d="M-30-14l6 2M-30 7l6 2M-30 28l6 2" stroke="var(--teal)" stroke-width="4"/></g>
+    <g data-step="1">
+      <path d="M279 152H370M370 180H279" stroke="var(--line)"/>
+      <g stroke="var(--amber)" stroke-width="3">
+        <path class="signal" d="M282 152H362M366 180H288"/>
+        <path d="m355 146 8 6-8 6M294 174l-8 6 8 6"/>
+      </g>
+      <path d="M324 146V94" stroke="var(--muted)"/>
+      <rect x="270" y="24" width="108" height="70" rx="9" fill="var(--paper)"/>
+      <path d="M281 73H367M281 49H367" stroke="var(--line)"/>
+      <path d="M282 67H297L305 52 314 67 326 37 337 74 345 55H365" stroke="var(--amber)" stroke-width="3"/>
+      <circle cx="365" cy="55" r="4" class="pulse" fill="var(--amber)" stroke="none"/>
+    </g>
+    <g data-step="2" stroke="var(--teal)" stroke-width="3">
+      <path class="signal" d="M411 215V225Q411 241 395 241H112Q69 241 69 223"/>
+      <path d="m60 232 9-10 10 9"/>
+      <circle cx="324" cy="241" r="18" fill="var(--paper)"/>
+      <path d="m315 241 6 6 12-13"/>
+    </g>
+    <text x="78" y="54">12 domains</text><text x="226" y="277">Application</text><text x="412" y="277">Data</text></svg></div><p class="result astro-4dw4sxam">80M+ monthly requests · complete production path</p><p class="astro-4dw4sxam">I operated and evolved the shared production system behind more than 80 million monthly HTTP requests across 12 domains, connecting edge, application delivery, data, security, observability, communications, recovery and business decisions.</p><a href="/case-studies/production-platform-ownership/" aria-label="Read case study: Operating an 80M+ Monthly-Request Platform Across 12 Domains" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--signature astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 01.2</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Inheriting and Mapping an Undocumented Production Estate</h3><div class="story-art" aria-hidden="true"><svg viewBox="0 0 480 300" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M28 66 141 29 250 64 365 29V211L250 246 141 211 28 247Z" fill="var(--paper)"/>
+    <path d="M141 29 250 64V246L141 211Z" fill="var(--soft)" stroke="var(--line)"/>
+    <path d="M28 66 141 29 250 64 365 29V211L250 246 141 211 28 247Z"/>
+    <path d="M41 80 126 52M41 93 105 72M265 78 347 53M265 90 325 72M177 200l57 18" stroke="var(--line)"/>
+    <g data-step="1" stroke="var(--teal)" stroke-width="3">
+      <path d="M143 145 182 103 223 147 287 113 324 144M223 147 209 187 276 198 309 166" class="signal"/>
+      <circle cx="182" cy="103" r="8" fill="var(--paper)" class="pulse"/><circle cx="223" cy="147" r="8" fill="var(--paper)" class="pulse"/><circle cx="287" cy="113" r="8" fill="var(--paper)" class="pulse"/><circle cx="209" cy="187" r="8" fill="var(--paper)" class="pulse"/><circle cx="276" cy="198" r="8" fill="var(--paper)" class="pulse"/>
+      <path d="M182 86c-5-8-16-17-16-27a16 16 0 1 1 32 0c0 10-11 19-16 27Z" fill="var(--teal)"/>
+      <circle cx="182" cy="59" r="6" fill="var(--paper)" stroke="none"/>
+    </g>
+    <g data-step="0">
+      <path d="m125 179 50 52" stroke="var(--ink)" stroke-width="15"/>
+      <path d="m140 195 33 34" stroke="var(--blue)" stroke-width="10"/>
+      <circle cx="96" cy="146" r="47" fill="var(--soft)" stroke-width="4"/>
+      <circle cx="96" cy="146" r="40" fill="var(--paper)" stroke="var(--blue)"/>
+      <g transform="translate(70 123)">
+        <rect width="52" height="20" rx="3" fill="var(--soft)"/>
+        <path d="M8 10H24"/><circle cx="42" cy="10" r="3" class="pulse" fill="var(--blue)" stroke="none"/>
+      </g><g transform="translate(70 149)">
+        <rect width="52" height="20" rx="3" fill="var(--soft)"/>
+        <path d="M8 10H24"/><circle cx="42" cy="10" r="3" class="pulse" fill="var(--blue)" stroke="none"/>
+      </g>
+    </g>
+    <g data-step="2">
+      <path d="M309 106Q340 88 380 112Q419 88 455 106V235Q416 219 380 241Q342 219 309 235Z" fill="var(--teal)"/>
+      <path d="M314 97Q346 82 380 104Q415 82 450 97V226Q414 212 380 234Q346 212 314 226Z" fill="var(--paper)"/>
+      <path d="M380 104V234M325 119Q346 112 368 125M325 132Q346 125 368 138M325 145Q346 138 368 151M325 178Q346 171 368 184M325 191Q346 184 368 197M391 170Q414 157 438 164M391 183Q414 170 438 177M391 196Q414 183 438 190" stroke="var(--muted)"/>
+      <path d="M399 95V144L410 133 421 144V91Q410 91 399 95Z" fill="var(--amber)" stroke="var(--amber)"/>
+    </g>
+    <text x="100" y="277">Services</text><text x="239" y="277">Links</text><text x="380" y="277">Runbooks</text></svg></div><p class="result astro-4dw4sxam">Live discovery · documentation · operating control</p><p class="astro-4dw4sxam">I operated and evolved the infrastructure behind a 12-domain international marketplace processing more than 80 million monthly requests, turning an undocumented estate into a coordinated platform for delivery, data, security, observability, recovery and communications.</p><a href="/case-studies/undocumented-production-estate/" aria-label="Read case study: Inheriting and Mapping an Undocumented Production Estate" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 01.3</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Building Observable, Self-Healing Production</h3><div class="story-art" aria-hidden="true"><svg viewBox="0 0 480 300" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g>
+      <rect x="20" y="29" width="289" height="235" rx="15" fill="var(--paper)"/>
+      <path d="M20 63h289M20 159h289" stroke="var(--line)"/>
+      <path d="M38 46h1m10 0h1m10 0h1" stroke="var(--muted)" stroke-width="5"/>
+      <path d="M38 140h252M38 243h252M48 110v30m34-30v30m34-30v30m34-30v30m34-30v30m34-30v30m34-30v30m34-30v30" stroke="var(--line)" stroke-width="1"/>
+      <text x="164" y="92">Gateway errors</text>
+      <text x="164" y="193">Renewals</text>
+      <g data-step="0" stroke="var(--amber)" stroke-width="3">
+        <path d="M38 136h25l7-6 5 6h19l10-29 9 29h43l5-5 5 5h44l10-29 9 29h60"/>
+        <g class="pulse" fill="var(--amber)"><circle cx="104" cy="107" r="3"/><circle cx="220" cy="107" r="3"/></g>
+      </g>
+      <g data-step="1" stroke="var(--blue)">
+        <path d="M104 115v47m116-47v47M104 202v12m116-12v12" stroke-dasharray="3 5"/>
+        <g class="rise" fill="var(--blue)">
+          <rect x="96" y="215" width="16" height="27" rx="3"/>
+          <rect x="212" y="215" width="16" height="27" rx="3"/>
+        </g>
+        <path d="M309 225h47v-29" class="signal"/>
+        <path d="M350 203l6-7 6 7"/>
+      </g>
+      <path d="M342 63h78l30 30v97H342Z" fill="var(--paper)"/>
+      <path d="M420 63v30h30" fill="var(--soft)"/>
+      <path d="M357 86h38m-38 23h76m-76 12h55" stroke="var(--muted)"/>
+      <g data-step="2" stroke="var(--teal)">
+        <path d="M386 173l-5 29 15-9 15 9-5-29" fill="var(--soft)"/>
+        <circle cx="396" cy="158" r="22" fill="var(--paper)"/>
+        <path d="M386 158l7 7 13-14" stroke-width="4"/>
+        <path d="M342 245h19l6-10 9 19 10-30 9 21h45" stroke-width="3"/>
+        <circle class="pulse" cx="440" cy="245" r="5" fill="var(--teal)"/>
+      </g>
+    </g></svg></div><p class="result astro-4dw4sxam">Observability, recovery and incident response</p><p class="astro-4dw4sxam">I connected application, host, database, security, domain, crawler and recording signals to bounded recovery—and traced a recurring Passenger failure beyond its runtime symptom to certificate renewal.</p><a href="/case-studies/observable-self-healing-production/" aria-label="Read case study: Building Observable, Self-Healing Production" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 01.4</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Multi-Layer Rails, Passenger, Nginx, Redis and PostgreSQL Performance</h3><div class="story-art" aria-hidden="true"><svg viewBox="0 0 480 300" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g>
+      <path d="M21 73h81q23 0 41 18l43 43h92l36-36q13-13 34-13h56v121H348q-21 0-34-13l-36-36h-92l-43 43q-18 18-41 18H21" fill="var(--paper)" stroke="var(--line)"/>
+      <g data-step="0" stroke="var(--amber)">
+        <path d="M23 95h85l48 39M23 196h85l48-39M23 146h145" class="signal"/>
+        <path d="M45 89v12m18-12v12m18-12v12m18-12v12m16-4v12m14 0v12M45 140v12m18-12v12m18-12v12m18-12v12m18-12v12m18-12v12m18-12v12M45 190v12m18-12v12m18-12v12m18-12v12m16-17v12m14-24v12" stroke-width="8"/>
+      </g>
+      <path d="M197 96h75v99h-75z" fill="var(--soft)"/>
+      <path d="M204 103l5 5m56-5-5 5m-56 80 5-5m56 5-5-5" stroke="var(--muted)"/>
+      <g data-step="1">
+        <path d="M184 145h101q11 0 23-11l21-19h37M285 145q11 0 23 11l21 19h37" stroke="var(--blue)" class="signal"/>
+        <circle cx="234" cy="145" r="29" fill="var(--paper)"/>
+        <g class="spin" stroke="var(--blue)">
+          <path d="M234 122v6m0 34v6m-23-23h6m34 0h6m-39-16 4 4m24 24 4 4m-32 0 4-4m24-24 4-4" stroke-width="4"/>
+          <circle cx="234" cy="145" r="10" fill="var(--soft)"/>
+        </g>
+      </g>
+      <path d="M357 102v87c0 24 93 24 93 0v-87" fill="var(--soft)"/>
+      <ellipse cx="403.5" cy="102" rx="46.5" ry="16" fill="var(--paper)"/>
+      <path d="M357 131c0 24 93 24 93 0m-93 29c0 24 93 24 93 0"/>
+      <g data-step="2" stroke="var(--teal)">
+        <path d="M174 105v81m-8-81h16m-16 81h16" stroke-width="4"/>
+        <path d="M174 98V51h38" stroke-dasharray="4 5"/>
+        <path d="M217 61c9-8 0-29 17-29s8 21 17 29ZM229 67q5 6 10 0" fill="var(--soft)"/>
+        <path class="pulse" d="M214 33l-5-5m45 5 5-5m-1 17h7m-55 0h-7" stroke-width="3"/>
+      </g>
+      <text x="85" y="257">Queue</text><text x="234" y="257">Processes</text><text x="386" y="257">Database</text>
+    </g></svg></div><p class="result astro-4dw4sxam">Cross-layer capacity and performance</p><p class="astro-4dw4sxam">I operated and evolved the shared production path behind more than 80 million monthly HTTP requests across 12 domains, connecting Cloudflare, Nginx, Passenger, Rails, PostgreSQL, Redis, observability, security controls and recovery operations.</p><a href="/case-studies/production-performance-engineering/" aria-label="Read case study: Multi-Layer Rails, Passenger, Nginx, Redis and PostgreSQL Performance" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 01.5</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Read-Only Infrastructure Audit Pipeline</h3><div class="story-art" aria-hidden="true"><svg viewBox="0 0 480 300" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(24 80)">
+      <rect width="110" height="130" rx="7" fill="var(--soft)"/>
+      <path d="M14 130v6h15v-6M80 130v6h15v-6"/>
+      <g transform="translate(9 10)">
+        <rect width="92" height="30" rx="4" fill="var(--paper)"/>
+        <path d="M10 10H42M10 17H35"/><circle cx="78" cy="15" r="4" fill="var(--teal)" stroke="none"/>
+      </g><g transform="translate(9 47)">
+        <rect width="92" height="30" rx="4" fill="var(--paper)"/>
+        <path d="M10 10H42M10 17H35"/><circle cx="78" cy="15" r="4" fill="var(--teal)" stroke="none"/>
+      </g><g transform="translate(9 84)">
+        <rect width="92" height="30" rx="4" fill="var(--paper)"/>
+        <path d="M10 10H42M10 17H35"/><circle cx="78" cy="15" r="4" fill="var(--teal)" stroke="none"/>
+      </g>
+    </g>
+    <g data-step="0">
+      <path d="M79 80V49Q79 39 89 39H194Q204 39 204 49V66" class="signal" stroke="var(--blue)" stroke-width="3"/>
+      <path d="m196 58 8 9 8-9" stroke="var(--blue)"/>
+      <circle cx="93" cy="141" r="29" fill="var(--paper)" stroke="var(--blue)" stroke-width="4"/>
+      <path d="m114 162 28 28" stroke="var(--blue)" stroke-width="10"/>
+      <path d="m79 133 8 8-8 8M94 150h12" stroke-width="3"/>
+    </g>
+    <g data-step="1">
+      <path d="M176 75H304L258 121V141L224 151V121Z" fill="var(--soft)"/>
+      <path d="M189 88H292" stroke="var(--teal)" stroke-width="4"/>
+      <path d="M209 100H272M222 111H259" stroke="var(--teal)"/>
+      <path d="M238 148V176" class="signal" stroke="var(--blue)" stroke-width="3"/>
+      <rect x="180" y="177" width="121" height="60" rx="7" fill="var(--paper)"/>
+      <rect x="188" y="185" width="105" height="44" rx="4" fill="var(--soft)"/>
+      <path d="M183 194h9M183 220h9M274 200V215" stroke-width="5"/>
+      <g transform="translate(238 207)"><g class="spin">
+        <circle r="14" fill="var(--paper)"/><path d="M0-14V-8M0 14V8M-14 0H-8M14 0H8"/><circle r="3" fill="var(--ink)"/></g>
+      </g>
+    </g>
+    <g data-step="2">
+      <path class="signal" d="M259 130H348" stroke="var(--teal)" stroke-width="3"/>
+      <path d="m339 123 9 7-9 7" stroke="var(--teal)"/>
+      <path d="M353 63H427L455 91V212H353Z" fill="var(--paper)"/>
+      <path d="M427 63V91H455" fill="var(--soft)"/>
+      <path d="M368 86H406M368 97H388" stroke-width="4"/>
+      <path d="M392 123H439M392 151H427M392 179H437" stroke="var(--muted)"/>
+      <path d="m368 123 5 5 10-11M368 151l5 5 10-11" stroke="var(--teal)" stroke-width="3"/>
+      <path d="M366 189 376 169 386 189Z" fill="var(--amber)" stroke="var(--amber)" class="pulse"/>
+      <path d="M376 177v4M376 185h.1" stroke="var(--paper)"/>
+    </g>
+    <text x="79" y="270">Read only</text><text x="240" y="270">Private</text><text x="404" y="270">Report</text></svg></div><p class="result astro-4dw4sxam">Read-only operational governance</p><p class="astro-4dw4sxam">I built a read-only audit workflow that separated sensitive collection records from sanitized reports, documented every remote command and surfaced uncertainty rather than filling gaps with guesses.</p><a href="/case-studies/infrastructure-audit-pipeline/" aria-label="Read case study: Read-Only Infrastructure Audit Pipeline" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 01.6</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Creating a DevOps Onboarding System Where No Handover Existed</h3><div class="story-art" aria-hidden="true"><svg viewBox="0 0 480 300" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(26 119)">
+      <rect width="163" height="111" rx="9" fill="var(--paper)"/>
+      <rect x="9" y="9" width="145" height="92" rx="4" fill="var(--soft)"/>
+      <path d="M0 111H163L170 121Q171 126 164 126H-1Q-8 126-7 121Z" fill="var(--paper)"/>
+      <path d="M61 112l4 5h34l4-5"/>
+    </g>
+    <g data-step="0">
+      <path d="M53 119V72H120V119" fill="var(--paper)"/>
+      <path d="M65 84H101M65 94H96M65 104H84" stroke="var(--blue)"/>
+      <path d="M60 142H154V206H60Z" fill="var(--paper)"/>
+      <path d="M60 155H154M68 149h1m6 0h1m6 0h1"/>
+      <path d="m75 169 10 9-10 9M94 187H115" stroke="var(--blue)" stroke-width="3"/>
+      <path d="M132 69Q153 56 183 57" class="signal" stroke="var(--blue)" stroke-width="3"/>
+      <path d="m176 49 9 8-9 8" stroke="var(--blue)"/>
+    </g>
+    <g data-step="1">
+      <g transform="translate(241 64) scale(.72)"><path d="M-42-32V32a42 14 0 0 0 84 0V-32" fill="var(--soft)"/>
+  <ellipse cy="-32" rx="42" ry="14" fill="var(--paper)"/>
+  <path d="M-42-11a42 14 0 0 0 84 0M-42 10a42 14 0 0 0 84 0"/>
+  <path d="M-30-14l6 2M-30 7l6 2M-30 28l6 2" stroke="var(--teal)" stroke-width="4"/></g>
+      <g transform="translate(241 206) scale(.72)"><path d="M-42-32V32a42 14 0 0 0 84 0V-32" fill="var(--soft)"/>
+  <ellipse cy="-32" rx="42" ry="14" fill="var(--paper)"/>
+  <path d="M-42-11a42 14 0 0 0 84 0M-42 10a42 14 0 0 0 84 0"/>
+  <path d="M-30-14l6 2M-30 7l6 2M-30 28l6 2" stroke="var(--teal)" stroke-width="4"/></g>
+      <g stroke="var(--teal)" stroke-width="3">
+        <path d="M241 102V167" class="signal"/>
+        <path d="m233 157 8 11 8-11"/>
+        <path d="M280 207Q301 207 301 186V85Q301 64 280 64" class="signal"/>
+        <path d="m288 56-9 8 9 8"/>
+      </g>
+      <circle cx="301" cy="136" r="15" fill="var(--paper)"/>
+      <path d="M294 132h14M294 140h14" stroke="var(--teal)" stroke-width="3"/>
+    </g>
+    <g data-step="2">
+      <rect x="334" y="73" width="120" height="171" rx="10" fill="var(--soft)"/>
+      <rect x="342" y="83" width="104" height="152" rx="4" fill="var(--paper)"/>
+      <path d="M367 94V73H382a12 12 0 0 1 24 0H421V94Z" fill="var(--ink)"/>
+      <circle cx="394" cy="73" r="4" fill="var(--paper)"/>
+      <path d="M376 118H430M376 139H422M376 160H427" stroke="var(--muted)"/>
+      <path d="m353 116 5 5 10-10M353 137l5 5 10-10M353 158l5 5 10-10" stroke="var(--teal)" stroke-width="3"/>
+      <path d="M355 176H432" stroke="var(--line)"/>
+      <path d="M421 217V209Q421 198 410 198H369M381 186l-12 12 12 12" stroke="var(--amber)" stroke-width="3"/>
+    </g>
+    <text x="107" y="276">Practice</text><text x="241" y="276">Restore</text><text x="394" y="276">Review</text></svg></div><p class="result astro-4dw4sxam">Mentoring, vendors and safe change</p><p class="astro-4dw4sxam">I turned infrastructure knowledge that had arrived without a handover into progressive onboarding, runbooks, reviewed changes and recovery practice—while owning provider decisions and cross-team production risk.</p><a href="/case-studies/platform-leadership-enablement/" aria-label="Read case study: Creating a DevOps Onboarding System Where No Handover Existed" class="astro-4dw4sxam">Read the engineering story →</a></article></div></div></section><section id="collection-2" class="section astro-q7obu3qe"><div class="shell stack--large astro-q7obu3qe"><div class="group-heading astro-q7obu3qe"><span class="astro-q7obu3qe">02</span><div class="measure stack astro-q7obu3qe"><p class="eyebrow astro-q7obu3qe">Story collection</p><h2 class="astro-q7obu3qe">Security and Edge</h2><p class="astro-q7obu3qe">How access, hostile traffic, DNS, TLS and crawler identity became permanent, reviewable production controls.</p></div></div><div class="study-grid astro-q7obu3qe"><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 02.1</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Establishing the Security Baseline for an Exposed Production Estate</h3><div class="story-art" aria-hidden="true"><svg viewBox="0 0 480 300" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g>
+      <path fill="var(--soft)" d="M24 165 226 74 456 163V179L254 273 24 181Z"/>
+      <path fill="var(--paper)" d="M24 165 226 74 456 163 254 257Z"/>
+      <path d="M254 257v16M139 211v16M357 209v16" stroke="var(--muted)"/>
+      <path fill="var(--soft)" stroke="none" d="M44 165 226 84 327 123 146 205Z"/>
+      <g data-step="0" stroke="var(--blue)" stroke-width="3">
+        <path class="signal" d="M50 179 116 149 179 180 278 129 354 158"/>
+        <path d="M205 155l14 4-6 12M313 135l7 10-12 3"/>
+        <circle cx="179" cy="180" r="5" fill="var(--paper)"/>
+      </g>
+      <g transform="translate(65 89)">
+        <path d="M0 0 9-4 109 35V95L100 99 0 60Z" fill="var(--soft)"/>
+        <path d="M0 0 100 39V99L0 60Z" fill="var(--paper)"/>
+        <path d="M0 14 100 53M100 39l9-4M9 10l1 .4m7 2.8 1 .4m7 2.8 1 .4" stroke="var(--muted)"/>
+        <circle cx="43" cy="54" r="17" fill="var(--soft)" transform="matrix(1 .39 0 1 6 -14)"/>
+        <path d="M32 50l34 13M49 40Q35 50 49 74Q63 64 49 40Z"/>
+      </g>
+      <g transform="translate(203 73) skewY(-24)">
+        <path d="M0 0H104V102H67V81a15 15 0 0 0-30 0v21H0Z" fill="var(--paper)"/>
+        <path stroke="var(--line)" d="M0 20H104M0 40H104M0 60H104M0 80H37M67 80H104M25 0v20m26-20v20M78 0v20M12 20v20m26-20v20m26-20v20m26-20v20M25 40v20m26-20v20m27-20v20M12 60v20m78-20v20M25 80v22m53-22v22"/>
+        <g data-step="1" stroke="var(--teal)" stroke-width="3" fill="var(--soft)">
+          <path d="M34 12Q52 10 52 4Q52 10 70 12V27Q70 44 52 54Q34 44 34 27Z"/>
+          <path d="M46 27V23a6 6 0 0 1 12 0V27"/>
+          <rect x="42" y="27" width="20" height="13" rx="3" fill="var(--paper)"/>
+        </g>
+      </g>
+      <g transform="translate(375 106)">
+        <path d="M-40 0V56a40 16 0 0 0 80 0V0" fill="var(--paper)"/>
+        <ellipse rx="40" ry="16" fill="var(--soft)"/>
+        <path d="M-40 19a40 16 0 0 0 80 0M-40 38a40 16 0 0 0 80 0"/>
+        <path stroke-width="4" d="M-31 16v1m0 18v1m0 18v1"/>
+      </g>
+      <circle cx="409" cy="177" r="21" fill="var(--paper)" stroke="none"/>
+      <g data-step="2" stroke="var(--teal)" stroke-width="3">
+        <path d="M185 184 213 210H230l8-14 11 29 9-15h32"/>
+        <circle class="pulse" cx="290" cy="210" r="4" fill="var(--teal)"/>
+        <circle cx="409" cy="177" r="21" fill="var(--paper)"/>
+        <path d="M398 177l7 7 15-16" stroke-width="4"/>
+      </g>
+      <text x="107" y="60">Public</text><text x="382" y="60">Private</text>
+    </g></svg></div><p class="result astro-4dw4sxam">Required paths · controlled exposure · access visibility</p><p class="astro-4dw4sxam">I transformed inconsistent exposure and access practices into a coherent production security baseline that separated public services from private dependencies and made continuous hostile activity observable and manageable.</p><a href="/case-studies/security-baseline-hardening/" aria-label="Read case study: Establishing the Security Baseline for an Exposed Production Estate" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 02.2</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Containing a CI-to-Production Intrusion at 02:00</h3><div class="story-art" aria-hidden="true"><svg viewBox="0 0 480 300" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g>
+      <path fill="var(--soft)" stroke="none" d="M24 229h116l16-11H40ZM336 229h106l20-11H356Z"/>
+      <path d="M134 179H193M285 179H348" stroke="var(--muted)" stroke-width="7"/>
+      <path d="M134 179H193M285 179H348" stroke="var(--paper)"/>
+      <g transform="translate(80 90)"><g fill="var(--paper)">
+  <path d="M-56 10 -42 0H56V120L42 130H-56Z" fill="var(--soft)"/>
+  <rect x="-56" y="10" width="99" height="120" rx="5"/>
+  <path d="M43 12 56 0M-56 49H43L56 39M-56 89H43L56 79"/>
+  <path stroke="var(--muted)" d="M-42 24v11m6-11v11m6-11v11m6-11v11m-18 29v11m6-11v11m6-11v11m6-11v11m-18 29v11m6-11v11m6-11v11m6-11v11"/>
+  <path stroke-width="4" d="M1 30H11M1 70H11M1 110H11"/>
+  <circle cx="37" cy="121" r="20" stroke="none"/>
+  <g data-step="2" stroke="var(--teal)" fill="var(--teal)">
+    <circle cx="26" cy="30" r="3"/><circle cx="26" cy="70" r="3"/><circle cx="26" cy="110" r="3"/>
+    <circle cx="37" cy="121" r="20" fill="var(--paper)" stroke-width="3"/>
+    <path d="M27 121l7 7 13-15" stroke-width="4" fill="none"/>
+  </g>
+</g></g>
+      <g transform="translate(400 90)"><g fill="var(--paper)">
+  <path d="M-56 10 -42 0H56V120L42 130H-56Z" fill="var(--soft)"/>
+  <rect x="-56" y="10" width="99" height="120" rx="5"/>
+  <path d="M43 12 56 0M-56 49H43L56 39M-56 89H43L56 79"/>
+  <path stroke="var(--muted)" d="M-42 24v11m6-11v11m6-11v11m6-11v11m-18 29v11m6-11v11m6-11v11m6-11v11m-18 29v11m6-11v11m6-11v11m6-11v11"/>
+  <path stroke-width="4" d="M1 30H11M1 70H11M1 110H11"/>
+  <circle cx="37" cy="121" r="20" stroke="none"/>
+  <g data-step="2" stroke="var(--teal)" fill="var(--teal)">
+    <circle cx="26" cy="30" r="3"/><circle cx="26" cy="70" r="3"/><circle cx="26" cy="110" r="3"/>
+    <circle cx="37" cy="121" r="20" fill="var(--paper)" stroke-width="3"/>
+    <path d="M27 121l7 7 13-15" stroke-width="4" fill="none"/>
+  </g>
+</g></g>
+      <g transform="translate(240 72)">
+        <circle r="51" fill="var(--soft)"/>
+        <circle r="44" fill="var(--paper)"/>
+        <path stroke="var(--muted)" d="M0-38v5M19-33l-2.5 4.3M33-19l-4.3 2.5M38 0h-5M33 19l-4.3-2.5M19 33l-2.5-4.3M0 38v-5M-19 33l2.5-4.3M-33 19l4.3-2.5M-38 0h5M-33-19l4.3 2.5M-19-33l2.5 4.3"/>
+        <path d="M0-29V0L20-12" stroke-width="4"/>
+        <circle r="4" fill="var(--ink)"/>
+      </g>
+      <g data-step="0" stroke="var(--amber)" stroke-width="3">
+        <path class="signal" d="M292 72H360Q377 72 377 89"/>
+        <circle class="pulse" cx="402" cy="59" r="19" fill="var(--paper)"/>
+        <path d="M402 50v10m0 7v.1M374 54h-8m13-15-6-6m57 21h8m-13-15 6-6" stroke-width="4"/>
+      </g>
+      <g fill="var(--paper)">
+        <path d="M178 199h122l7 11H171Z" fill="var(--soft)"/>
+        <path d="M188 199V181h12v18m79 0V181h12v18"/>
+        <path data-only="0" d="M194 179H285" stroke-width="7"/>
+        <path data-only="2" d="M194 179l69-39" stroke-width="7"/>
+        <g data-step="1" stroke="var(--amber)">
+          <g data-only="1">
+            <path d="M194 179l69-39" stroke-width="7"/>
+            <path d="M255 179q0-11-6-19l-1 10m1-10 9 4" fill="none"/>
+          </g>
+        </g>
+        <circle cx="194" cy="179" r="7"/><circle cx="285" cy="179" r="7"/>
+      </g>
+      <text x="80" y="265">Build server</text><text x="400" y="265">Production</text>
+    </g></svg></div><p class="result astro-4dw4sxam">Detection → containment → recovery → hardening</p><p class="astro-4dw4sxam">At approximately 02:00 on a Saturday, I used an access control I had built to detect an anomalous production session, trace it to a compromised Jenkins/CI pivot, contain and eradicate the intrusion, recover service and harden both environments.</p><a href="/case-studies/ci-production-intrusion/" aria-label="Read case study: Containing a CI-to-Production Intrusion at 02:00" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 02.3</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Automated Threat-Reputation and Enforcement System</h3><div class="story-art" aria-hidden="true"><svg viewBox="0 0 480 300" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g>
+      <g fill="var(--paper)" stroke="var(--line)">
+        <path d="M23 127H75C122 127 119 50 189 50H426V88H189C147 88 148 145 119 146C148 147 147 198 189 198H424V236H189C119 236 122 165 75 165H23Z"/>
+        <path d="M23 122v48m402-125v48m0 100v48"/>
+      </g>
+      <g stroke="var(--muted)" fill="var(--paper)">
+        <circle cx="35" cy="146" r="7"/><circle cx="59" cy="146" r="7"/>
+        <circle cx="87" cy="146" r="15" fill="var(--soft)"/>
+        <path d="M81 146h12m-6-6v12"/>
+      </g>
+      <g data-step="0" stroke="var(--teal)" stroke-width="3">
+        <path class="signal" d="M98 137C125 116 129 69 189 69H423"/>
+        <path d="M423 59l16 10-16 10Z" fill="var(--teal)"/>
+        <path d="M212 44q17 9 35 0v22q0 18-17.5 28Q212 84 212 66Z" fill="var(--paper)"/>
+        <path d="M221 66l6 6 11-13" stroke-width="4"/>
+        <circle cx="160" cy="74" r="6" class="pulse" fill="var(--teal)"/>
+        <circle cx="358" cy="69" r="6" class="pulse" fill="var(--teal)"/>
+      </g>
+      <text x="230" y="123">Trusted</text>
+      <path d="M97 155C120 174 135 217 183 217H354" stroke="var(--line)" stroke-width="3"/>
+      <g data-step="1" stroke="var(--blue)" stroke-width="3">
+        <path d="M97 155C120 174 135 217 183 217H327" class="signal"/>
+        <path d="M124 178l8 8-8 8-8-8Zm162 31 8 8-8 8-8-8Z" fill="var(--paper)"/>
+      </g>
+      <g transform="translate(215 201)">
+        <path d="M-28 28l-31 31" stroke-width="13"/>
+        <path d="M-35 35l-23 23" stroke="var(--soft)" stroke-width="6"/>
+        <circle r="42" fill="var(--paper)" stroke-width="3"/>
+        <circle r="35" stroke="var(--line)"/>
+        <path d="M-21 15h42" stroke="var(--muted)"/>
+        <g data-step="1" stroke="var(--blue)" stroke-width="6">
+          <path class="rise" d="M-16 8V0M-5 8V-14M6 8V-6M17 8V-19"/>
+        </g>
+      </g>
+      <text x="232" y="274">Review</text>
+      <g transform="translate(375 163)">
+        <path d="M-5 37v34h10V37" fill="var(--soft)"/>
+        <rect x="-21" y="70" width="42" height="9" rx="3" fill="var(--paper)"/>
+        <circle r="43" fill="var(--soft)"/>
+        <circle r="34" fill="var(--paper)"/>
+        <path d="M0-25v5M25 0h-5M0 25v-5M-25 0h5M-7-43v-7h14v7M-11-50h22"/>
+        <g data-step="2" stroke="var(--amber)" stroke-width="3">
+          <path d="M0-13V0l13 8" stroke-width="4"/>
+          <path d="M34-37A51 51 0 0 1 28 43l3-12m-3 12 13 1"/>
+          <path class="pulse" d="M-36 44h7v19h-7Z" stroke-width="4" fill="var(--paper)"/>
+        </g>
+      </g>
+      <text x="375" y="274">Expiry</text>
+    </g></svg></div><p class="result astro-4dw4sxam">Continuous, reversible threat enforcement</p><p class="astro-4dw4sxam">I designed and operated a threat-reputation control loop that turned suspicious production activity into reviewable edge or host action while protecting legitimate users, operators and crawlers from false positives.</p><a href="/case-studies/security-automation-abuseipdb/" aria-label="Read case study: Automated Threat-Reputation and Enforcement System" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 02.4</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Migrating 12 Production Domains Behind Cloudflare</h3><div class="story-art" aria-hidden="true"><svg viewBox="0 0 480 300" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g>
+      <text x="85" y="32">12 domains</text>
+      <rect x="21" y="43" width="128" height="165" rx="13" fill="var(--soft)" stroke="var(--line)"/>
+      <g fill="var(--paper)" stroke="var(--muted)" stroke-width="1.5">
+        <rect x="34" y="57" width="28" height="24" rx="4"/><rect x="71" y="57" width="28" height="24" rx="4"/><rect x="108" y="57" width="28" height="24" rx="4"/>
+        <rect x="34" y="94" width="28" height="24" rx="4"/><rect x="71" y="94" width="28" height="24" rx="4"/><rect x="108" y="94" width="28" height="24" rx="4"/>
+        <rect x="34" y="131" width="28" height="24" rx="4"/><rect x="71" y="131" width="28" height="24" rx="4"/><rect x="108" y="131" width="28" height="24" rx="4"/>
+        <rect x="34" y="168" width="28" height="24" rx="4"/><rect x="71" y="168" width="28" height="24" rx="4"/><rect x="108" y="168" width="28" height="24" rx="4"/>
+        <path d="M39 64h18m19 0h18m19 0h18M39 101h18m19 0h18m19 0h18M39 138h18m19 0h18m19 0h18M39 175h18m19 0h18m19 0h18"/>
+      </g>
+      <path d="M174 209h137m-126 8h115" stroke="var(--line)"/>
+      <path d="M195 209v-83a50 50 0 0 1 100 0v83h-19v-83a31 31 0 0 0-62 0v83Z" fill="var(--soft)"/>
+      <path d="M202 193h6m-6-24h6m-6-43a43 43 0 0 1 43-43m43 110h-6m6-24h-6" stroke="var(--muted)" stroke-width="1.3"/>
+      <text x="245" y="243">Edge</text>
+      <rect x="355" y="116" width="98" height="92" rx="9" fill="var(--paper)"/>
+      <path d="M364 124h80v76h-80z" fill="var(--soft)" stroke="var(--line)"/>
+      <path d="M369 139h69m-69 24h69m-69 24h69m-41-6h18m-18-24h18m-18-24h18" stroke="var(--muted)" stroke-width="1.4"/>
+      <path d="M362 208v7m84-7v7" stroke="var(--muted)"/>
+      <text x="404" y="243">Origin</text>
+      <rect x="328" y="37" width="117" height="56" rx="10" fill="var(--paper)" stroke="var(--line)"/>
+      <text x="386" y="59">DNS-01</text>
+      <path d="M345 76h26m30 0h26" stroke="var(--line)"/>
+      <g data-step="0" stroke="var(--blue)">
+        <rect x="108" y="131" width="28" height="24" rx="4" stroke-width="2.5"/>
+        <path class="signal" d="M136 143h7v59q0 18-18 18H70q-13 0-13 7"/>
+        <path d="m52 222 5 6 5-6"/>
+        <path d="M49 233v45h48v-34l-10-11Zm38 0v11h10m-40 8h31m-31 8h31m-31 8h21" fill="var(--paper)"/>
+        <path d="M98 238h9v35m-1-21q15-9 24 0a14 14 0 0 1-10 23m-2-6-5 6 7 2"/>
+      </g>
+      <g data-step="1" stroke="var(--teal)">
+        <path class="signal" d="M149 150h13m22 0h11m19 0h62m19 0h20m22 0h18"/>
+        <path d="m268 145 7 5-7 5m79-10 7 5-7 5"/>
+        <circle cx="173" cy="150" r="11" fill="var(--paper)"/><circle cx="326" cy="150" r="11" fill="var(--paper)"/>
+        <path d="M169 149h8v6h-8zm1 0v-2a3 3 0 0 1 6 0v2m146 0h8v6h-8zm1 0v-2a3 3 0 0 1 6 0v2" stroke-width="1.2"/>
+      </g>
+      <g data-step="2" stroke="var(--blue)">
+        <path class="signal" d="M328 63h-55q-28 0-28 13m199 2h11q8 0 8 8v25q0 9-9 9"/>
+        <path d="m240 71 5 5 5-5m208 44-5 5 5 5"/>
+        <circle cx="386" cy="76" r="9" fill="var(--paper)"/>
+        <path d="m382 76 3 3 5-6"/>
+        <g class="pulse" fill="var(--teal)" stroke="none"><circle cx="377" cy="133" r="3"/><circle cx="377" cy="157" r="3"/><circle cx="377" cy="181" r="3"/></g>
+      </g>
+    </g></svg></div><p class="result astro-4dw4sxam">12-domain edge, DNS and TLS control</p><p class="astro-4dw4sxam">I migrated and integrated Cloudflare across 12 production domains, centralizing DNS, edge security, TLS/DNS-01 lifecycle, crawler access and domain monitoring through staged validation and rollback.</p><a href="/case-studies/cloudflare-edge-integration/" aria-label="Read case study: Migrating 12 Production Domains Behind Cloudflare" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 02.5</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Crawler Trust and SEO Visibility Control Plane</h3><div class="story-art" aria-hidden="true"><svg viewBox="0 0 480 300" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g>
+      <g transform="rotate(-12 83 116)">
+        <rect x="26" y="65" width="110" height="102" rx="10" fill="var(--soft)" stroke="var(--line)"/>
+        <path d="M31 79h96" stroke="var(--line)"/>
+      </g>
+      <rect x="31" y="64" width="107" height="100" rx="10" fill="var(--paper)"/>
+      <path d="M31 81h107m-92 18h66m-66 10h47m-47 14h64m-64 10h54m-54 15h33" stroke="var(--muted)" stroke-width="1.3"/>
+      <g fill="var(--muted)" stroke="none"><circle cx="43" cy="73" r="1.7"/><circle cx="50" cy="73" r="1.7"/><circle cx="57" cy="73" r="1.7"/></g>
+      <path d="m217 140 32 31a7 7 0 0 1-10 10l-32-31" fill="var(--soft)"/>
+      <circle cx="181" cy="114" r="49" fill="var(--paper)"/>
+      <circle cx="181" cy="114" r="41" fill="var(--soft)" stroke="var(--line)"/>
+      <path d="M181 84v5m0 50v5m-30-30h5m50 0h5" stroke="var(--muted)" stroke-width="1.4"/>
+      <g fill="var(--paper)" stroke="var(--line)">
+        <rect x="326" y="35" width="135" height="40" rx="11"/>
+        <rect x="326" y="89" width="135" height="40" rx="11"/>
+        <rect x="326" y="143" width="135" height="40" rx="11"/>
+      </g>
+      <text x="385" y="61">Verified</text>
+      <text x="385" y="115">Unresolved</text>
+      <text x="385" y="169">Suspicious</text>
+      <rect x="27" y="213" width="360" height="67" rx="12" fill="var(--paper)" stroke="var(--line)"/>
+      <text x="84" y="253">403 / 5xx</text>
+      <path d="M132 225v43m14-5h226m-226-14h226m-226-14h226" stroke="var(--line)" stroke-width="1.3"/>
+      <rect x="409" y="215" width="49" height="64" rx="11" fill="var(--soft)" stroke="var(--line)"/>
+      <path d="M420 247h27m-13-11v22" stroke="var(--muted)" stroke-width="1.3"/>
+      <g data-step="0" stroke="var(--blue)">
+        <path class="signal" d="M113 64V52q0-9 9-9h31q28 0 28 22"/>
+        <path d="m176 58 5 7 5-7M170 109l11-6 11 6v10l-11 6-11-6zM170 109l11 6 11-6m-11 6v10"/>
+        <circle class="pulse" cx="113" cy="53" r="3" fill="var(--paper)"/>
+      </g>
+      <g data-step="1" stroke="var(--blue)">
+        <path class="signal" d="M159 159v25q0 10-10 10h-58q-7 0-7 7v12"/>
+        <path d="m79 207 5 6 5-6"/>
+        <path d="M146 257h20l11-12 16 12h21l15-22 13 18 16-3 10-9 18 16h22l9-10 18 7h32" stroke-width="2.3"/>
+        <circle class="pulse" cx="229" cy="235" r="3.3" fill="var(--paper)"/>
+      </g>
+      <g data-step="2">
+        <path class="signal" d="M222 88h30q12 0 23-13l8-9q10-11 23-11h19" stroke="var(--teal)"/>
+        <path class="signal" d="M230 109h95" stroke="var(--blue)"/>
+        <path class="signal" d="M225 135h29q10 0 20 10l8 8q10 10 24 10h19" stroke="var(--amber)"/>
+        <path d="m319 50 6 5-6 5m119-5 3 3 5-6" stroke="var(--teal)"/>
+        <path d="m319 104 6 5-6 5m123-7h.1m-.1 4h.1" stroke="var(--blue)" stroke-width="2.3"/>
+        <path d="m319 158 6 5-6 5m120-8 6 6m0-6-6 6" stroke="var(--amber)"/>
+        <path class="signal" d="M388 244h20" stroke="var(--teal)"/>
+        <path d="M446 242a13 13 0 0 0-22-4l-4 5m0-7v7h7m-6 9a13 13 0 0 0 22 4l4-5m0 7v-7h-7" stroke="var(--teal)"/>
+      </g>
+    </g></svg></div><p class="result astro-4dw4sxam">Crawler trust and search visibility</p><p class="astro-4dw4sxam">I built and operated a crawler trust and visibility control plane across 12 production domains, protecting Google, Bing, OpenAI, Anthropic and other legitimate agents while controlling impersonation, abuse and infrastructure cost.</p><a href="/case-studies/seo-control-plane/" aria-label="Read case study: Crawler Trust and SEO Visibility Control Plane" class="astro-4dw4sxam">Read the engineering story →</a></article></div></div></section><section id="collection-3" class="section section--quiet astro-q7obu3qe"><div class="shell stack--large astro-q7obu3qe"><div class="group-heading astro-q7obu3qe"><span class="astro-q7obu3qe">03</span><div class="measure stack astro-q7obu3qe"><p class="eyebrow astro-q7obu3qe">Story collection</p><h2 class="astro-q7obu3qe">Data and Real-Time Systems</h2><p class="astro-q7obu3qe">Measured data operations and secure recording infrastructure, each validated as part of the wider application path.</p></div></div><div class="study-grid astro-q7obu3qe"><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 03.1</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Reclaiming 66 GiB from a Production PostgreSQL Database</h3><div class="story-art" aria-hidden="true"><svg viewBox="0 0 480 300" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g>
+      <path d="M19 235H461" stroke="var(--line)"/>
+      <g data-step="0">
+        <path d="M32 65v150c0 26 132 26 132 0V65" fill="var(--paper)"/>
+        <path d="M32 65v50c0 26 132 26 132 0V65" fill="var(--soft)" stroke="var(--amber)"/>
+        <path d="M40 88v34m12-29v35m12-31v35m12-33v34m12-33v34m12-34v34m12-34v34m12-36v34m12-37v35m12-39v35m10-40v34" stroke="var(--amber)" stroke-width="3"/>
+        <ellipse cx="98" cy="65" rx="66" ry="20" fill="var(--paper)"/>
+        <path d="M32 165c0 26 132 26 132 0"/>
+      </g>
+      <path d="M164 65h151m-151 50h151" stroke="var(--line)" stroke-dasharray="4 6"/>
+      <path d="M181 65v50m-6-50h12m-12 50h12" stroke="var(--amber)"/>
+      <text x="244" y="96">66 GiB</text>
+      <g data-step="1">
+        <path class="signal" d="M165 179h149" stroke="var(--blue)"/>
+        <path d="M305 173l9 6-9 6" stroke="var(--blue)"/>
+        <path d="M240 139q14 11 32 11v26q0 26-32 42-32-16-32-42v-26q18 0 32-11Z" fill="var(--paper)"/>
+        <path d="M224 177l11 11 21-24" stroke="var(--teal)" stroke-width="5"/>
+      </g>
+      <path d="M316 115V65a66 20 0 0 1 132 0v50M316 65a66 20 0 0 0 132 0" stroke="var(--line)" stroke-dasharray="5 6"/>
+      <g data-step="2">
+        <path d="M316 115v100c0 26 132 26 132 0V115" fill="var(--soft)"/>
+        <ellipse cx="382" cy="115" rx="66" ry="20" fill="var(--paper)"/>
+        <path d="M316 165c0 26 132 26 132 0"/>
+        <path d="M341 151v5m0 45v5" stroke="var(--teal)" stroke-width="7" class="pulse"/>
+      </g>
+      <text x="98" y="268">≈ 199 GiB</text><text x="382" y="268">133 GiB</text>
+    </g></svg></div><p class="result astro-4dw4sxam">199 → 133 GiB · 66 GiB reclaimed</p><p class="astro-4dw4sxam">I reduced a production PostgreSQL database from approximately 199 GiB to 133 GiB, reclaiming 66 GiB—about 33%—through targeted maintenance, controlled access and recovery-aware validation.</p><a href="/case-studies/postgresql-storage-optimization/" aria-label="Read case study: Reclaiming 66 GiB from a Production PostgreSQL Database" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 03.2</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Secure Multidomain Recording Platform — 100 Parallel Workers Validated</h3><div class="story-art" aria-hidden="true"><svg viewBox="0 0 480 300" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g>
+      <rect x="20" y="77" width="156" height="118" rx="10" fill="var(--paper)"/>
+      <path d="M20 173H176M81 195l-4 19h42l-4-19M66 214h64" fill="var(--soft)"/>
+      <path d="M34 97v-7h8m112 0h8v7M34 153v7h8m112 0h8v-7" stroke="var(--muted)"/>
+      <g data-step="0">
+        <circle cx="85" cy="115" r="14" fill="var(--soft)"/>
+        <path d="M57 153c0-29 56-29 56 0Z" fill="var(--blue)" stroke="var(--blue)"/>
+        <circle class="pulse" cx="142" cy="105" r="6" fill="var(--amber)" stroke="none"/>
+        <path d="M46 184h99" stroke="var(--line)"/><path d="M46 184h58" stroke="var(--blue)" stroke-width="4"/>
+      </g>
+      <g data-step="1">
+        <path d="M177 136H260" stroke="var(--line)"/>
+        <path d="M177 136H260" class="signal" stroke="var(--teal)"/>
+        <path d="M251 130l9 6-9 6M207 125v-10a11 11 0 0 1 22 0v10"/>
+        <rect x="200" y="124" width="36" height="29" rx="6" fill="var(--soft)"/>
+        <path d="M218 136v5" stroke-width="4"/>
+      </g>
+      <rect x="262" y="38" width="184" height="210" rx="14" fill="var(--paper)"/>
+      <path d="M277 55h154M277 232h154" stroke="var(--line)"/>
+      <g stroke-width="9" stroke-dasharray=".1 15.9">
+        <g data-step="0"><path d="M282 71h64.1" stroke="var(--blue)"/></g>
+        <g data-step="2"><path d="M362 71h64.1M282 87h144.1M282 103h144.1M282 119h144.1M282 135h144.1M282 151h144.1M282 167h144.1M282 183h144.1M282 199h144.1M282 215h144.1" stroke="var(--teal)"/></g>
+      </g>
+      <text x="98" y="273">5 workers</text><text x="218" y="184">Private</text>
+      <text x="354" y="273">100 tested</text>
+    </g></svg></div><p class="result astro-4dw4sxam">5 baseline → 100 validated · up to 300 target</p><p class="astro-4dw4sxam">I progressed a JWT-secured Jitsi/Jibri recording platform from an initial five-worker baseline to 100 successfully validated parallel workers, with an architecture designed toward a future target of up to 300.</p><a href="/case-studies/secure-video-platform-modernization/" aria-label="Read case study: Secure Multidomain Recording Platform — 100 Parallel Workers Validated" class="astro-4dw4sxam">Read the engineering story →</a></article></div></div></section><section id="collection-4" class="section astro-q7obu3qe"><div class="shell stack--large astro-q7obu3qe"><div class="group-heading astro-q7obu3qe"><span class="astro-q7obu3qe">04</span><div class="measure stack astro-q7obu3qe"><p class="eyebrow astro-q7obu3qe">Story collection</p><h2 class="astro-q7obu3qe">Cloud Foundations and Teaching</h2><p class="astro-q7obu3qe">Earlier cloud-delivery foundations and applied security education that made repeatability and technical transfer part of the operating method.</p></div></div><div class="study-grid astro-q7obu3qe"><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 04.1</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">AWS EKS Delivery, Observability and Anomaly Detection</h3><div class="story-art" aria-hidden="true"><svg viewBox="0 0 480 300" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <g>
+        <g fill="var(--paper)">
+          <path d="M26 169L110 129L194 169V190L110 231L26 190Z" fill="var(--soft)"/>
+          <path d="M26 169L110 210L194 169M110 210V231"/>
+          <path d="M40 185L67 198M79 204L85 207" stroke="var(--muted)" stroke-width="3"/>
+          <path d="M26 129L110 89L194 129V150L110 191L26 150Z"/>
+          <path d="M26 129L110 170L194 129M110 170V191"/>
+          <path d="M40 145L67 158M79 164L85 167" stroke="var(--muted)" stroke-width="3"/>
+          <path d="M137 167L143 164M153 159L159 156M169 151L175 148" stroke="var(--teal)" stroke-width="4"/>
+          <path d="M137 207L143 204M153 199L159 196M169 191L175 188" stroke="var(--teal)" stroke-width="4"/>
+          <rect x="245" y="53" width="212" height="178" rx="13"/>
+          <path d="M245 82H457M263 97V211H440" stroke="var(--line)"/>
+          <path d="M264 126H440M264 155H440M264 184H440" stroke="var(--line)" stroke-dasharray="3 6"/>
+          <path d="M262 68H288M413 68H422M431 68H440" stroke="var(--muted)" stroke-width="4"/>
+        </g>
+        <path d="M54 65L110 38L166 65V118L110 145L54 118Z" fill="var(--paper)" stroke="none"/>
+        <g data-step="0" stroke="var(--blue)">
+          <path d="M54 65L110 38L166 65V118L110 145L54 118Z" fill="var(--paper)"/>
+          <path d="M54 65L110 92L166 65L110 38Z" fill="var(--soft)"/>
+          <path d="M110 92V145M83 52L138 79V95L149 90V73L94 46" fill="var(--paper)"/>
+          <path d="M65 90L94 104M65 101L84 110"/>
+          <path class="signal" d="M34 61V110M186 61V110"/>
+          <path d="M28 103L34 110L40 103M180 103L186 110L192 103"/>
+        </g>
+        <g data-step="1" stroke="var(--teal)">
+          <path class="signal" d="M202 148H237"/>
+          <path d="M228 140L237 148L228 156"/>
+          <path d="M264 160H440V191H264Z" fill="var(--soft)" stroke="none"/>
+          <path d="M264 179L276 174L286 182L300 167L311 175L327 172L335 177" stroke-width="3"/>
+          <circle class="pulse" cx="335" cy="177" r="4" fill="var(--teal)"/>
+        </g>
+        <g data-step="2" stroke="var(--amber)">
+          <path d="M335 177L347 169L358 137L367 151L381 107L397 141L408 129L421 165L438 173" stroke-width="3"/>
+          <circle class="pulse" cx="381" cy="107" r="8" fill="var(--paper)" stroke-width="3"/>
+          <circle cx="381" cy="107" r="3" fill="var(--amber)"/>
+          <path d="M381 121V210" stroke-dasharray="3 5"/>
+        </g>
+        <text x="110" y="266">Workload</text>
+        <text x="351" y="266">CPU activity</text>
+      </g></svg></div><p class="result astro-4dw4sxam">AWS EKS and observability</p><p class="astro-4dw4sxam">I designed and implemented an AWS EKS delivery and observability environment, then used Metricbeat and Kibana anomaly detection to observe behavior during a controlled DDoS-style load test.</p><a href="/case-studies/aws-eks-observability/" aria-label="Read case study: AWS EKS Delivery, Observability and Anomaly Detection" class="astro-4dw4sxam">Read the engineering story →</a></article><article class="case-card card case-card--supporting astro-4dw4sxam"><header class="astro-4dw4sxam"><p class="meta astro-4dw4sxam">Case study 04.2</p><span aria-hidden="true" class="astro-4dw4sxam"></span></header><h3 class="astro-4dw4sxam">Applied Cybersecurity and CTF Laboratories</h3><div class="story-art" aria-hidden="true"><svg viewBox="0 0 480 300" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g>
+      <path d="M34 249H444" stroke="var(--line)"/>
+      <path d="M322 214H372Q410 214 410 177V154" stroke-width="7"/>
+      <path d="M322 214H372Q410 214 410 177V154" stroke="var(--paper)" stroke-width="3"/>
+      <rect x="44" y="45" width="290" height="184" rx="13" fill="var(--soft)"/>
+      <rect x="55" y="59" width="268" height="157" rx="5" fill="var(--paper)"/>
+      <path d="M23 229H355Q355 247 336 247H42Q23 247 23 229Z" fill="var(--soft)"/>
+      <path d="M158 229v7h61v-7M55 80H323M180 80V216" stroke="var(--muted)"/>
+      <path d="M67 69h1m8 0h1m8 0h1M189 52h1" stroke-width="4"/>
+      <g transform="translate(117 147)">
+        <g data-step="0" stroke="var(--blue)">
+          <rect x="-50" y="-55" width="100" height="110" rx="12" stroke-dasharray="5 5"/>
+          <path fill="var(--soft)" d="M-32-24 0-40 32-24V12L0 28-32 12Z"/>
+          <path d="M-32-24 0-8 32-24M0-8v36M-15-32 16-16v12"/>
+        </g>
+        <path d="M-8 24V17a8 8 0 0 1 16 0V24" stroke-width="3"/>
+        <rect x="-15" y="23" width="30" height="21" rx="5" fill="var(--paper)"/>
+        <path d="M0 31v5" stroke-width="4"/>
+      </g>
+      <g stroke="var(--muted)">
+        <path d="M195 98h31m8 0h29m8 0h34M195 111h14m82 0h14M195 181h20m-20 13h37m8 0h20"/>
+        <path d="M284 170l31 31" stroke="var(--ink)" stroke-width="14"/>
+        <path d="M290 176l24 24" stroke="var(--soft)" stroke-width="6"/>
+      </g>
+      <circle cx="253" cy="141" r="44" fill="var(--paper)" stroke-width="3"/>
+      <circle cx="253" cy="141" r="36" fill="var(--soft)" stroke="var(--line)"/>
+      <g data-step="1" stroke="var(--blue)" stroke-width="3">
+        <path d="M234 124h19m7 0h11m-37 34h8m8 0h20"/>
+        <path d="M226 142h14l7-7 8 12 6-5h18" stroke="var(--amber)"/>
+        <circle cx="278" cy="142" r="3" fill="var(--amber)" stroke="var(--amber)" class="pulse"/>
+      </g>
+      <g transform="translate(410 107)">
+        <rect x="-15" y="30" width="30" height="19" rx="4" fill="var(--soft)"/>
+        <circle r="44" fill="var(--paper)"/>
+        <circle r="36" fill="var(--soft)" stroke="var(--line)"/>
+        <g data-step="2" stroke="var(--teal)" stroke-width="3">
+          <path d="M-20-12A23 23 0 1 1-23 6M-20-25V-12H-7"/>
+          <path d="M-9 0l6 6L9-7"/>
+        </g>
+      </g>
+      <text x="410" y="44">Reset</text>
+      <text x="189" y="278">Isolated lab</text>
+    </g></svg></div><p class="result astro-4dw4sxam">Applied security education</p><p class="astro-4dw4sxam">I designed and delivered two isolated laboratories that connected offensive investigation with defensive architecture, repeatable setup, validation, teardown and explicit authorized-use boundaries.</p><a href="/case-studies/applied-cybersecurity-labs/" aria-label="Read case study: Applied Cybersecurity and CTF Laboratories" class="astro-4dw4sxam">Read the engineering story →</a></article></div></div></section><section class="section boundary-section astro-q7obu3qe"><div class="shell boundary-grid astro-q7obu3qe"><div class="stack astro-q7obu3qe"><p class="eyebrow astro-q7obu3qe">Public engineering detail</p><h2 class="astro-q7obu3qe">Useful architecture, disciplined boundaries</h2></div><div class="stack astro-q7obu3qe"><p class="lede astro-q7obu3qe">The case studies publish operating scale, architecture, decisions, validation and approved results. Domains, addresses, credentials, source code, customer data, exact defensive thresholds and current production configuration remain private.</p><a href="/parcours/#apprentus" class="astro-q7obu3qe">Connect the cases to the Apprentus chapter →</a></div></div></section></main><footer class="site-footer astro-jo6i4kqk"><div class="shell footer-grid astro-jo6i4kqk"><div class="stack astro-jo6i4kqk"><strong class="astro-jo6i4kqk">Youssef Douma</strong><p class="astro-jo6i4kqk">Sr. Site Reliability Engineer</p><p class="astro-jo6i4kqk">Founder, Solen Digital</p><p class="quality astro-jo6i4kqk">Engineering reliable systems and clear technical decisions.</p></div><nav class="footer-nav astro-jo6i4kqk" aria-label="Footer navigation"><span class="meta astro-jo6i4kqk">Explore</span><a href="/case-studies/" class="astro-jo6i4kqk">Case Studies</a><a href="/parcours/" class="astro-jo6i4kqk">Parcours</a><a href="/capabilities/" class="astro-jo6i4kqk">Capabilities</a><a href="/projects/" class="astro-jo6i4kqk">Projects</a></nav><div class="footer-links astro-jo6i4kqk"><span class="meta astro-jo6i4kqk">Connect</span><a href="mailto:YoussefDouma@hotmail.com" class="astro-jo6i4kqk">Email</a><a class="external astro-jo6i4kqk" href="https://www.linkedin.com/in/doumayoussef" target="_blank" rel="noreferrer">LinkedIn</a><a class="external astro-jo6i4kqk" href="https://github.com/jodouma" target="_blank" rel="noreferrer">GitHub</a><a href="/contact/" class="astro-jo6i4kqk">Contact page</a></div><p class="meta astro-jo6i4kqk">Based in Tunisia · Open to relevant international opportunities</p></div></footer></body></html>
